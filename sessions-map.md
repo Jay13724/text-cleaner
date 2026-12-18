@@ -1,16 +1,10 @@
 # מפת השיחות
 
-נבנה אוטומטית מ־475 שיחות. לחיצה על שם שיחה פותחת אותה בכל מכשיר (claude.ai/code).
+נבנה אוטומטית מ־1049 שיחות. לחיצה על שם שיחה פותחת אותה בכל מכשיר (claude.ai/code).
 אל תערוך ידנית: כל שיחה מעדכנת את הקובץ בסוף העבודה (ראה CLAUDE.md).
 ✅ = מתחת ל־65% מהאורך, אפשר להמשיך בה. ⛔ = מלאה, פותחים חדשה.
 
 ## לקוחות
-
-### נועם שואר
-
-| עודכן | שיחה | מלאה | מצב אחרון |
-|---|---|---|---|
-| 2026-12-11 | [פייסבוק · תקלות פרסום ופתרון + לקוח: נועם שואר · תשובות לתיקוני ההסכם](https://claude.ai/code/session_01AuoNtF9TeBMZm4Prhaqm1t) | ✅ | שתי טיוטות במייל: שאלה לקבוצות AI ותשובות לנועם על 8 התיקונים |
 
 ### משה בר
 
@@ -18,10 +12,36 @@
 |---|---|---|---|
 | 2026-11-09 | [לקוח: משה בר-נס · מפת שיחה1](https://claude.ai/code/session_01AuoNtJZLueuAG9yRRz9AhZ) | ? |  |
 
+### רוני כהן
+
+| עודכן | שיחה | מלאה | מצב אחרון |
+|---|---|---|---|
+| 2026-12-15 | [לקוח: רוני כהן · תקלת Tax ID בהרשמה לקלוד](https://claude.ai/code/session_01AuoNtJ4pAxzwg7TE5bJgE3) | ? |  |
+
+### שולמית וסילביה
+
+| עודכן | שיחה | מלאה | מצב אחרון |
+|---|---|---|---|
+| 2026-11-23 | [לקוח: שולמית וסילביה · איך לבנות את אתר Lake Mates](https://claude.ai/code/session_01AuoNtJuFEsiPx15GQKb79C) | ? |  |
+
 ## מכירות ושיחות התאמה
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
+| 2026-12-17 | [טבלת ייצוגים משיחת מכירה1](https://claude.ai/code/session_01AuoNtEmCvs14uGignbtvq8) | ? |  |
+| 2026-12-17 | [טבלת ייצוגים משיחת מכירה](https://claude.ai/code/session_01AuoNtGbx825RWHgiPhuBoY) | ? |  |
+| 2026-12-13 | [שיחות מכירה ב-Webinar Switch](https://claude.ai/code/session_01AuoNtGnXNUz9zHEJhkMPwe) | ? |  |
+| 2026-12-08 | [תסריט המכירות של דורון יודן](https://claude.ai/code/session_01AuoNtHhQpAp7vH82sjG3xh) | ? |  |
+| 2026-12-06 | [משפך מכירות מהשיחה עם דורון](https://claude.ai/code/session_01AuoNtHgPJSsGME4GoFWZdt) | ? |  |
+| 2026-12-03 | [מחירי ההצעה בדפדפן](https://claude.ai/code/session_01AuoNtFY7exsN1idJUF7WeW) | ? |  |
+| 2026-12-03 | [תמלול חלק הגדלת המכירות](https://claude.ai/code/session_01AuoNtExLf57jtWLETivafT) | ? |  |
+| 2026-11-30 | [מפת מכירות של אריאל](https://claude.ai/code/session_01AuoNtGDYV8FCVoFDjc2HFZ) | ? |  |
+| 2026-11-30 | [סטטוס הסרטון של לירון](https://claude.ai/code/session_01AuoNtF8bZNTVG8ayBsJdP5) | ? |  |
+| 2026-11-30 | [הצעה לנועם שואר](https://claude.ai/code/session_01AuoNtGugykARxtHhWPL8W4) | ? |  |
+| 2026-11-29 | [טיפול בהתנגדויות לקוחות](https://claude.ai/code/session_01AuoNtG15eKD6t5DkJx799q) | ? |  |
+| 2026-11-19 | [תסריט מכירה עליי1](https://claude.ai/code/session_01AuoNtHadHEUPLgabiDKYfi) | ? |  |
+| 2026-11-18 | [תסריט מכירה עליי](https://claude.ai/code/session_01AuoNtGWZfhByJjFwuazuia) | ? |  |
+| 2026-11-17 | [מעקב אחר החבילה שלי](https://claude.ai/code/session_01AuoNtES6EsLAzeRdFy9KoY) | ? |  |
 | 2026-11-12 | [שיחת מכירה עם ניר עופר](https://claude.ai/code/session_01AuoNtHnEnD8a7RDbxjnzTh) | ? |  |
 | 2026-11-11 | [שיחת מכירה1](https://claude.ai/code/session_01AuoNtGTCWmdhkNcvG6coxj) | ? |  |
 | 2026-11-10 | [משוב על שיחות מכירה1](https://claude.ai/code/session_01AuoNtHxWAimfDAyf2G61TG) | ? |  |
@@ -56,8 +76,27 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
-| 2026-11-23 | [וובינר סוויץ' · מחשבון שידורים, הכנסה וכיסוי השקעה](https://claude.ai/code/session_01AuoNtHjHRyQMdVXqKrvu7E) | ✅ | מחשבון: https://claude.ai/artifact/23oowgMmCiT3dV2ksNtTpv . הועבר לשני המחשבים: קישור עם מספרי השאלון בכל מפת שיחה |
-| 2026-11-20 | [וובינר סוויץ' · ניסוי הודעות שיחת התאמה בשני מסלולים (במייל, 21.11)](https://claude.ai/code/session_01AuoNtG8QgAmGKEcv795FGC) | ✅ 15% | ניסוי הודעות הסתיים (במייל בלבד, 21.11). פתוח: אימוג'י שבור בתזכורת השאלון, לתקן מהמחשב |
+| 2026-12-16 | [חלופות לוובינר במשפך המכירה](https://claude.ai/code/session_01AuoNtEYhbwQxTAbYQRAxnR) | ? |  |
+| 2026-12-15 | [הפסקת מסרי פולואפ לסאני](https://claude.ai/code/session_01AuoNtEsWD1YtrVVMMViY7q) | ? |  |
+| 2026-12-13 | [פרקי וובינר סוויץ' לרוני](https://claude.ai/code/session_01AuoNtJwzgMdDxT4CBvrEeq) | ? |  |
+| 2026-12-02 | [מדריך משפך שיווקי עם קלנדלי1](https://claude.ai/code/session_01AuoNtEpA3T2c5yCtFQTJUJ) | ? |  |
+| 2026-12-02 | [מדריך משפך שיווקי עם קלנדלי](https://claude.ai/code/session_01AuoNtHWG6tpN6g2YtFx5J9) | ? |  |
+| 2026-12-02 | [מחסנית מיילים לרב-מסר](https://claude.ai/code/session_01AuoNtJFJTUkvZPbSbqjSTf) | ? |  |
+| 2026-11-29 | [דף מכירה תוכנית ארי2](https://claude.ai/code/session_01AuoNtFnA1PoABoq4S9uSyY) | ? |  |
+| 2026-11-29 | [דף מכירה תוכנית ארי1](https://claude.ai/code/session_01AuoNtFgPkFXFEaH5KTbqKW) | ? |  |
+| 2026-11-29 | [דף מכירה תוכנית ארי](https://claude.ai/code/session_01AuoNtHUC5a9xp8wyXDR56E) | ? |  |
+| 2026-11-27 | [המסר המזוקק שלי](https://claude.ai/code/session_01AuoNtFdmV2TzBorEJbR4Zj) | ? |  |
+| 2026-11-26 | [שיחות המכירה של Webinar Switch](https://claude.ai/code/session_01AuoNtJAyGAB2qyTRZGvaWp) | ? |  |
+| 2026-11-26 | [סיכום עצות למשא ומתן מסרטון](https://claude.ai/code/session_01AuoNtFU2qxNUM6W18JEHvF) | ? |  |
+| 2026-11-25 | [קידום אורגני וליד מוואטסאפ](https://claude.ai/code/session_01AuoNtFyRBHGBd995XWFriH) | ? |  |
+| 2026-11-25 | [משפך ספר ארי](https://claude.ai/code/session_01AuoNtGRx7QWN3w1cVsJoXT) | ? |  |
+| 2026-11-24 | [גליון מסרי פולואפ](https://claude.ai/code/session_01AuoNtHfYSsrbVbtouYLsx9) | ? |  |
+| 2026-11-23 | [וובינר סוויץ' · מחשבון שידורים, הכנסה וכיסוי השקעה](https://claude.ai/code/session_01AuoNtHjHRyQMdVXqKrvu7E) | ? |  |
+| 2026-11-21 | [וובינר סוויץ' · ניסוי הודעות שיחת התאמה בשני מסלולים (במייל, 21.11)](https://claude.ai/code/session_01AuoNtG8QgAmGKEcv795FGC) | ? |  |
+| 2026-11-20 | [אתר · דף almost-finished סרטונים מחזיר 404](https://claude.ai/code/session_01AuoNtHyc9MJVjonBB8e3TE) | ? |  |
+| 2026-11-20 | [וובינר סוויץ' · לינק לקביעת פגישה למייל](https://claude.ai/code/session_01AuoNtFhKonqQemR6JE59X8) | ? |  |
+| 2026-11-19 | [פרקי פודקאסט בדף הבית](https://claude.ai/code/session_01AuoNtGTgHyKsQNy21rv25p) | ? |  |
+| 2026-11-16 | [שירן שלם ברב מסר](https://claude.ai/code/session_01AuoNtEjT2J6gAeoUiyvKrJ) | ? |  |
 | 2026-11-14 | [וובינר סוויץ' · נרשמים לא קובעים שיחה (בדיקה 14.11)](https://claude.ai/code/session_01AuoNtFfsjezNvynqQbpHY1) | ? |  |
 | 2026-11-12 | [תמלולי הפודקאסט1](https://claude.ai/code/session_01AuoNtHyp3XyERxqZckBbds) | ? |  |
 | 2026-11-12 | [מסר מזוקק+32](https://claude.ai/code/session_01AuoNtEv5jJEX5K2jQ6F8SU) | ? |  |
@@ -120,6 +159,66 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
+| 2026-12-17 | [דף נחיתה לוובינר SmartProfile](https://claude.ai/code/session_01AuoNtJ7txxuE7npPLUUKoX) | ? |  |
+| 2026-12-17 | [וובינר שירי דולב3](https://claude.ai/code/session_01AuoNtEr58pfeARC7LjLVej) | ? |  |
+| 2026-12-17 | [וובינר שירי דולב2](https://claude.ai/code/session_01AuoNtGSAkt3pN3g1yVEFAS) | ? |  |
+| 2026-12-17 | [וובינר שירי דולב1](https://claude.ai/code/session_01AuoNtGLDpQrnVqnfYB5iob) | ? |  |
+| 2026-12-17 | [וובינר סיגלית סובל סביון](https://claude.ai/code/session_01AuoNtFZ4DwYVXAsCc5j1HA) | ? |  |
+| 2026-12-17 | [וובינר שירי דולב](https://claude.ai/code/session_01AuoNtEnru8QkqvX1gzzQvx) | ? |  |
+| 2026-12-16 | [פוסט הפניה לוובינר1](https://claude.ai/code/session_01AuoNtFDhPbDSsurhzjFRzy) | ? |  |
+| 2026-12-16 | [אנשי קשר מאומתים במעבירי וובינרים](https://claude.ai/code/session_01AuoNtEZbBy3xJoF7yb8e4V) | ? |  |
+| 2026-12-15 | [פוסט הפניה לוובינר2](https://claude.ai/code/session_01AuoNtEqLjQPJ5uDBg1QNCQ) | ? |  |
+| 2026-12-15 | [פוסט הפניה לוובינר](https://claude.ai/code/session_01AuoNtHxF2vNwZ1iRaJw45c) | ? |  |
+| 2026-12-14 | [מעבירי וובינרים סבב 2](https://claude.ai/code/session_01AuoNtEoQdivSgGXtyZrXkn) | ? |  |
+| 2026-12-14 | [מצגת מהוובינר של רוני4](https://claude.ai/code/session_01AuoNtGdE1tWTvx6NmC89jr) | ? |  |
+| 2026-12-14 | [מצגת מהוובינר של רוני3](https://claude.ai/code/session_01AuoNtFEx3buWaLQxzEJN1h) | ? |  |
+| 2026-12-14 | [מצגת מהוובינר של רוני2](https://claude.ai/code/session_01AuoNtEWvSuoSBaBvuc9r4n) | ? |  |
+| 2026-12-14 | [מצגת מהוובינר של רוני1](https://claude.ai/code/session_01AuoNtFscgDHULeuAzEyh3i) | ? |  |
+| 2026-12-14 | [מצגת מהוובינר של רוני](https://claude.ai/code/session_01AuoNtGKGXBRmS9GGN915rr) | ? |  |
+| 2026-12-14 | [וובינר של רוני כהן](https://claude.ai/code/session_01AuoNtF6dV79BNVkptCdC2J) | ? |  |
+| 2026-12-14 | [שאלון מחירי מוצרים לוובינרים](https://claude.ai/code/session_01AuoNtFxqxV6e9mB3UL8PZP) | ? |  |
+| 2026-12-13 | [וובינר רוני כהן והכנות לפגישה](https://claude.ai/code/session_01AuoNtFX981yszuaesZk9ni) | ? |  |
+| 2026-12-13 | [משוב על הוובינר של ענבל](https://claude.ai/code/session_01AuoNtGkKQgaumyPwnXGeGh) | ? |  |
+| 2026-12-13 | [מאגר מעבירי הוובינרים](https://claude.ai/code/session_01AuoNtFUUtevXedmgXJnHNv) | ? |  |
+| 2026-12-09 | [שאלון למי שאין לו וובינר1](https://claude.ai/code/session_01AuoNtG4HNqRrwm31LPzECD) | ? |  |
+| 2026-12-09 | [שאלון למי שאין לו וובינר](https://claude.ai/code/session_01AuoNtJSm2yomarfHgedKpz) | ? |  |
+| 2026-12-03 | [שיווק שירות וובינרים](https://claude.ai/code/session_01AuoNtGypmRKUratY9SWY9h) | ? |  |
+| 2026-12-03 | [וובינר השקעות של מולי רובינזון1](https://claude.ai/code/session_01AuoNtGTdoppL1coX2Yjrib) | ? |  |
+| 2026-12-02 | [וובינר השקעות של מולי רובינזון](https://claude.ai/code/session_01AuoNtERayRPETdWQbpZ61y) | ? |  |
+| 2026-12-02 | [מאגר מילים נרדפות לוובינר בפייסבוק](https://claude.ai/code/session_01AuoNtGqvFoMB4p51Q6T43E) | ? |  |
+| 2026-12-01 | [ניתוח וובינרים ומכירת נדלן3](https://claude.ai/code/session_01AuoNtJeCNc7FLxMCKdE7N3) | ? |  |
+| 2026-12-01 | [מיילים לוובינר בסגנון גארי הלברט1](https://claude.ai/code/session_01AuoNtEVmzEzkysjdWQiXLP) | ? |  |
+| 2026-12-01 | [מיילים לוובינר בסגנון גארי הלברט](https://claude.ai/code/session_01AuoNtFwLAHTk7ZCHThhNW2) | ? |  |
+| 2026-12-01 | [ניתוח וובינרים ומכירת נדלן2](https://claude.ai/code/session_01AuoNtHrMpiqpBLveX7EuiS) | ? |  |
+| 2026-12-01 | [מגנט לידים לבדיקת וובינר](https://claude.ai/code/session_01AuoNtEXWv9ovgqiQXWGHGC) | ? |  |
+| 2026-11-30 | [שינויים בוובינר של ארי1](https://claude.ai/code/session_01AuoNtEcsdAB8gqWTWDe4b8) | ? |  |
+| 2026-11-30 | [משוב וובינר רחמני1](https://claude.ai/code/session_01AuoNtJB6wgM74VucfQZmnd) | ? |  |
+| 2026-11-30 | [שינויים בוובינר של ארי](https://claude.ai/code/session_01AuoNtH3QpKDNdEJJrL6Cwf) | ? |  |
+| 2026-11-30 | [משוב וובינר רחמני](https://claude.ai/code/session_01AuoNtH81tTEGMhNU2hZBYM) | ? |  |
+| 2026-11-29 | [בקשת ההפסקה של ארי בוובינר](https://claude.ai/code/session_01AuoNtFQHsUchMMLk11Ve5U) | ? |  |
+| 2026-11-29 | [מצגת וובינר מכירת נדלן](https://claude.ai/code/session_01AuoNtFXnpkPg7E7ckD5odt) | ? |  |
+| 2026-11-28 | [לקוחות פוטנציאליים · טבלה מדף בכתב יד (הכפלת אחוז הגעה לוובינר)](https://claude.ai/code/session_01AuoNtH5ekTcJSba1xiQaTf) | ? |  |
+| 2026-11-26 | [ניתוח וובינרים ומכירת נדלן1](https://claude.ai/code/session_01AuoNtErkZ9Y9C9o8ifXZ3f) | ? |  |
+| 2026-11-26 | [ניתוח וובינרים ומכירת נדלן](https://claude.ai/code/session_01AuoNtExpgNZEJQKzZaLyYt) | ? |  |
+| 2026-11-26 | [דף נחיתה וובינר ארי1](https://claude.ai/code/session_01AuoNtGG5XswnmEqNN6ortD) | ? |  |
+| 2026-11-26 | [הקלטת וובינר של ערן רחמים](https://claude.ai/code/session_01AuoNtEMNj2yYUsbaDzhahx) | ? |  |
+| 2026-11-26 | [וובינר צחי רבאל](https://claude.ai/code/session_01AuoNtFmbXEfMRYhZEES6CN) | ? |  |
+| 2026-11-25 | [דף נחיתה וובינר ארי](https://claude.ai/code/session_01AuoNtHgj8n1E9XA4AQUWA5) | ? |  |
+| 2026-11-24 | [מצגת וובינר ארי - טיוטה7](https://claude.ai/code/session_01AuoNtEmMN2d58GHragPcuT) | ? |  |
+| 2026-11-19 | [משימות וובינרים של צחי3](https://claude.ai/code/session_01AuoNtJuUPR1S59unxMdtnj) | ? |  |
+| 2026-11-19 | [משימות וובינרים של צחי2](https://claude.ai/code/session_01AuoNtEFMKhYC3CumyakWhs) | ? |  |
+| 2026-11-19 | [משימות וובינרים של צחי1](https://claude.ai/code/session_01AuoNtFacj2G1eh2hfyZojD) | ? |  |
+| 2026-11-19 | [משימות וובינרים של צחי](https://claude.ai/code/session_01AuoNtFAyRyAUoLVcxxJ97F) | ? |  |
+| 2026-11-19 | [קיצורי דרך לוובינרי נדלן](https://claude.ai/code/session_01AuoNtJPLA1sMWVMxXMYv5S) | ? |  |
+| 2026-11-17 | [ספירת מילים בדף webinar-switch-steps](https://claude.ai/code/session_01AuoNtFMM1LTHcwQL5jRgi8) | ? |  |
+| 2026-11-17 | [מצגת וובינר ארי - טיוטה8](https://claude.ai/code/session_01AuoNtEimLxtUWdt67r5Kp5) | ? |  |
+| 2026-11-17 | [מצגת וובינר ארי - טיוטה6](https://claude.ai/code/session_01AuoNtG2vGAm4urNii5TEw2) | ? |  |
+| 2026-11-17 | [וובינר נדלן1](https://claude.ai/code/session_01AuoNtGjVJHywebWbb7vdLr) | ? |  |
+| 2026-11-17 | [ניתוח וובינר אמנון](https://claude.ai/code/session_01AuoNtJSZdXNmroqgiUaQVs) | ? |  |
+| 2026-11-16 | [מצגת וובינר ארי - טיוטה5](https://claude.ai/code/session_01AuoNtFLgKjzLep4t2DwPFZ) | ? |  |
+| 2026-11-16 | [מצגת וובינר ארי - טיוטה4](https://claude.ai/code/session_01AuoNtEUGi9BCc8KFugenZZ) | ? |  |
+| 2026-11-16 | [מצגת וובינר ארי - טיוטה2](https://claude.ai/code/session_01AuoNtH2WV6gqdBTbtSGmHV) | ? |  |
+| 2026-11-15 | [ארי אוריאלי · וובינרים של אנשי ברזל ומבנה1](https://claude.ai/code/session_01AuoNtFCdtu92fvavAW6K6M) | ? |  |
 | 2026-11-12 | [רעיונות למייל לוובינר4](https://claude.ai/code/session_01AuoNtHBHLguD7ixiqth3Y9) | ? |  |
 | 2026-11-12 | [רעיונות למייל לוובינר3](https://claude.ai/code/session_01AuoNtGEKNNczQ5YKKEkx27) | ? |  |
 | 2026-11-12 | [רעיונות למייל לוובינר2](https://claude.ai/code/session_01AuoNtFSFS9N6wJSX7zE6Mb) | ? |  |
@@ -166,7 +265,21 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
-| 2026-11-14 | [תמלול מדיטציה של באני החומל](https://claude.ai/code/session_01AuoNtEd2ZCCnB5KYJySggb) | ? |  |
+| 2026-12-18 | [קורס yesh11111 ליצירת סרטונים1](https://claude.ai/code/session_01AuoNtG3XyTPNUeAUWqDaY8) | ? |  |
+| 2026-12-16 | [קורס yesh11111 ליצירת סרטונים](https://claude.ai/code/session_01AuoNtEU9GpgsMwBYR4sL6t) | ? |  |
+| 2026-12-13 | [תמלול שיחה עם נועם שואר](https://claude.ai/code/session_01AuoNtFx5KHvpwmQi39Y7Jd) | ? |  |
+| 2026-12-08 | [סקיל סרטונים קצרים1](https://claude.ai/code/session_01AuoNtEx7mQXH8RRbuVYRgD) | ? |  |
+| 2026-12-07 | [סקיל סרטונים קצרים](https://claude.ai/code/session_01AuoNtGwLSm98AxAHyJvaBH) | ? |  |
+| 2026-12-02 | [תמלול ואהבת לרעך כמוך](https://claude.ai/code/session_01AuoNtGYxnuciYybMWeUrVG) | ? |  |
+| 2026-11-30 | [תמלול הודעת וואטסאפ מנועם](https://claude.ai/code/session_01AuoNtEXwTs2aSWMm4KMXKq) | ? |  |
+| 2026-11-29 | [הקלטת ותמלול שיחות טלפון](https://claude.ai/code/session_01AuoNtGGHBkMsWrh6EScLEm) | ? |  |
+| 2026-11-26 | [כיתוביות לסרטוני אנאבלה וניצן](https://claude.ai/code/session_01AuoNtEro3KVsgifbJGotVf) | ? |  |
+| 2026-11-25 | [אודיו חסר בסרטוני ארי החתוכים](https://claude.ai/code/session_01AuoNtFNDboQS52tH82Ez14) | ? |  |
+| 2026-11-21 | [מדיטציית האני החומל · התמלול המלא בצ'אט](https://claude.ai/code/session_01AuoNtHFAzSQEUrCzQb1xuH) | ? |  |
+| 2026-11-19 | [הקלטות זום ותמלולי שיעורים1](https://claude.ai/code/session_01AuoNtJGzfJF4FWVvNQCZdz) | ? |  |
+| 2026-11-19 | [הקלטות זום ותמלולי שיעורים](https://claude.ai/code/session_01AuoNtFxB1uqC4ctdhocgyT) | ? |  |
+| 2026-11-18 | [תמלול השיחה עם צחי](https://claude.ai/code/session_01AuoNtF6WnbGhQEmwUFY5q7) | ? |  |
+| 2026-11-14 | [מדיטציית האני החומל · תמלול לפי שלבים ודף עבודה](https://claude.ai/code/session_01AuoNtEd2ZCCnB5KYJySggb) | ? |  |
 | 2026-11-14 | [תמלול הקלטות זום עם רוני2](https://claude.ai/code/session_01AuoNtJmZdNKTS2VrfDhGr9) | ? |  |
 | 2026-11-12 | [סרטונים קצרים5](https://claude.ai/code/session_01AuoNtGnF1Lj7qce2CdVw3n) | ? |  |
 | 2026-11-12 | [סרטונים קצרים4](https://claude.ai/code/session_01AuoNtF6Lsbn6zDGnFtMRor) | ? |  |
@@ -205,7 +318,23 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
-| 2026-11-19 | [אתר · הערכת קורס SEO של גרישה פיינברג](https://claude.ai/code/session_01AuoNtJAcBF7SG4yhmokNnh) | ? | תוכנית "קידום אורגני אוטומטי" v2 בדרייב (הורדת הקורס, GEO, אשכול קורסים, נייד); הועברה לביצוע במחשב |
+| 2026-12-10 | [תמונות ועיצוב באתר בסגנון גוטארדו3](https://claude.ai/code/session_01AuoNtEQHr6T6yJBMepE6YB) | ? |  |
+| 2026-12-10 | [פונט האתר בכל הדפים](https://claude.ai/code/session_01AuoNtEWwwhkB2Vci6yfM4P) | ? |  |
+| 2026-12-10 | [המלצות לשינויים באתר לשיפור המרות](https://claude.ai/code/session_01AuoNtJStUZUxoKPKjecHNV) | ? |  |
+| 2026-12-10 | [תמונות ועיצוב באתר בסגנון גוטארדו2](https://claude.ai/code/session_01AuoNtGyp1hCmx5Si7k7fuA) | ? |  |
+| 2026-12-10 | [תמונות ועיצוב באתר בסגנון גוטארדו1](https://claude.ai/code/session_01AuoNtEJJgQeNnFQGR9Cdc4) | ? |  |
+| 2026-12-10 | [תמונות ועיצוב באתר בסגנון גוטארדו1](https://claude.ai/code/session_01AuoNtG37vQPyUvodQqE1Qk) | ? |  |
+| 2026-12-06 | [Event lead בדף המכירה](https://claude.ai/code/session_01AuoNtJsKeSUkm4Tx3tBzRU) | ? |  |
+| 2026-11-30 | [באג בדף שכחתי סיסמה](https://claude.ai/code/session_01AuoNtF8a4oaEFdwUo2APNj) | ? |  |
+| 2026-11-29 | [אתר atobe-program-review במשקפי ארי](https://claude.ai/code/session_01AuoNtGmfWwLRLNQFzBaLBt) | ? |  |
+| 2026-11-23 | [תכנון האתר לפי שולמית וסילביה2](https://claude.ai/code/session_01AuoNtFdrhXx7BETxJK4X8e) | ? |  |
+| 2026-11-23 | [תכנון האתר לפי שולמית וסילביה1](https://claude.ai/code/session_01AuoNtGTNByREDheS3zaAqg) | ? |  |
+| 2026-11-20 | [סרטון עדויות מדף המכירה](https://claude.ai/code/session_01AuoNtJBML6YW5hXq6AbhFN) | ? |  |
+| 2026-11-19 | [סרטון עדויות מדף המכירה1](https://claude.ai/code/session_01AuoNtGVTwxZC5uvXwBP1jF) | ? |  |
+| 2026-11-19 | [תכנון האתר לפי שולמית וסילביה](https://claude.ai/code/session_01AuoNtEKMvhyzbEKTPLc3mD) | ? |  |
+| 2026-11-19 | [אתר · הערכת קורס SEO של גרישה פיינברג](https://claude.ai/code/session_01AuoNtJAcBF7SG4yhmokNnh) | ? |  |
+| 2026-11-19 | [מסמך Google למייל ולאתר1](https://claude.ai/code/session_01AuoNtGCQmUDQp8LDzoNRK7) | ? |  |
+| 2026-11-19 | [מסמך Google למייל ולאתר](https://claude.ai/code/session_01AuoNtGRfFKF2NJxhEWw68n) | ? |  |
 | 2026-11-12 | [שיפור המרה וחוויית גלישה באתר](https://claude.ai/code/session_01AuoNtGUyvDvjbCk9ANNGhJ) | ? |  |
 | 2026-11-10 | [סקיל דף2](https://claude.ai/code/session_01AuoNtEGPLiLvgD2u9AEJSZ) | ? |  |
 | 2026-11-10 | [סקיל דף1](https://claude.ai/code/session_01AuoNtEmscsGkYgB7VnuqYq) | ? |  |
@@ -239,8 +368,34 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
-| 2026-12-13 | [טלפרומפטר · אפליקציה לטלפון](https://claude.ai/code/session_01AuoNtGFfjA3mwNmgwJY5K3) | ✅ | אפליקציית טלפרומפטר: https://claude.ai/artifact/8BtUvoS1Dy9WMbjxwkbh6P , קוד בענף claude/serene-curie-iafrqg |
-| 2026-11-23 | [כלים · משימות מתוזמנות בענן במקום במחשב](https://claude.ai/code/session_01AuoNtGf9MnUp6V77EvnEMV) | ✅ | הוראה קבועה נוספה ל־CLAUDE.md; תיקון IDEAS ממתין לאישור |
+| 2026-12-17 | [תקלה ב-Claude in Chrome](https://claude.ai/code/session_01AuoNtEiePhJfJcuxKrtV4G) | ? |  |
+| 2026-12-16 | [קישור קלנדלי לאורה זילבר](https://claude.ai/code/session_01AuoNtEiSFY2yZsm599gXnH) | ? |  |
+| 2026-12-14 | [פגישת התאמה והודעות וואטסאפ לסאני](https://claude.ai/code/session_01AuoNtJxqn6RfnhmM9hSjAR) | ? |  |
+| 2026-12-14 | [בעיית תגובה מ-Claude](https://claude.ai/code/session_01AuoNtJAWyRnbn4UmXKAGUY) | ? |  |
+| 2026-12-14 | [הודעת וואטסאפ מיואב מרקוביץ'](https://claude.ai/code/session_01AuoNtGrUVNXLqT3LjS8N6f) | ? |  |
+| 2026-12-13 | [שומר חיבור Claude ופרסום לפייסבוק2](https://claude.ai/code/session_01AuoNtJa9nTR57Zow9NSiai) | ? |  |
+| 2026-12-11 | [שומר חיבור Claude ופרסום לפייסבוק1](https://claude.ai/code/session_01AuoNtJRkFxswyZUVQibuFS) | ? |  |
+| 2026-12-11 | [שומר חיבור Claude ופרסום לפייסבוק](https://claude.ai/code/session_01AuoNtJTc8GJyTCpv2fdDis) | ? |  |
+| 2026-12-10 | [Claude in Chrome הנחיות אוטומציית דפדפן](https://claude.ai/code/session_01AuoNtFfH239e5g4DQA4nKx) | ? |  |
+| 2026-12-08 | [עבודה מקבילית וחיסכון בטוקנים](https://claude.ai/code/session_01AuoNtFoV8PqGCUePCAWojE) | ? |  |
+| 2026-12-03 | [קריסת וואטסאפ האישי](https://claude.ai/code/session_01AuoNtJZbHo2pzRtNsw3UaJ) | ? |  |
+| 2026-12-03 | [קהילת אימייל מרקטינג בווטסאפ העסקי](https://claude.ai/code/session_01AuoNtG4ciZ4aZtykhkQxBb) | ? |  |
+| 2026-12-02 | [תקלה בשליחת וואטסאפ לנרשמים להתאמה1](https://claude.ai/code/session_01AuoNtK4GDq8MrhmnaM6aEB) | ? |  |
+| 2026-12-02 | [תקלה בשליחת וואטסאפ לנרשמים להתאמה](https://claude.ai/code/session_01AuoNtGDsLh5g8QZLqjXgAE) | ? |  |
+| 2026-12-02 | [Claude in Chrome browser automation](https://claude.ai/code/session_01AuoNtGoeaWmidxKnYZXvCA) | ? |  |
+| 2026-12-02 | [חלון השיחה של Claude](https://claude.ai/code/session_01AuoNtJf6Swxubh5niC7ndX) | ? |  |
+| 2026-12-01 | [התעדכנות זמינות קלנדלי](https://claude.ai/code/session_01AuoNtEVgHnjE5sh3teAoME) | ? |  |
+| 2026-11-29 | [Claude in Chrome browser automation](https://claude.ai/code/session_01AuoNtFYJpent81snSQhFq7) | ? |  |
+| 2026-11-23 | [צלילי התראות בוואטסאפ](https://claude.ai/code/session_01AuoNtHe78RgjbJtzHWgebK) | ? |  |
+| 2026-11-23 | [אישי · מייל ווואטסאפ לרוני ברגר ביום ראשון](https://claude.ai/code/session_01AuoNtHqyGDmX7HdBpj6f7K) | ? |  |
+| 2026-11-23 | [איטליה · IDEAS 2026 סן מרינו: QR, מסנן ג'ימייל והתראת וואטסאפ](https://claude.ai/code/session_01AuoNtHzqZqa2p6Kre7N4zm) | ? |  |
+| 2026-11-20 | [WhatsApp כפול על שולחן העבודה1](https://claude.ai/code/session_01AuoNtFgoJkmyFkYwJuhofs) | ? |  |
+| 2026-11-20 | [WhatsApp כפול על שולחן העבודה](https://claude.ai/code/session_01AuoNtFXziW1bSELe7rsZwT) | ? |  |
+| 2026-11-19 | [הודעות מתומללות מוואטסאפ של לוטן](https://claude.ai/code/session_01AuoNtJr229vGhmKjSAk4T1) | ? |  |
+| 2026-11-19 | [הודעות וואטסאפ ללקוחות פוטנציאליים](https://claude.ai/code/session_01AuoNtH75KzamEh97RHNHfo) | ? |  |
+| 2026-11-18 | [Claude in Chrome browser automation](https://claude.ai/code/session_01AuoNtJd78eFcuuA9MjhEr5) | ? |  |
+| 2026-11-18 | [הודעה לענבל נאור בוואטסאפ](https://claude.ai/code/session_01AuoNtEkdxVoKWVwg19BN7k) | ? |  |
+| 2026-11-17 | [הודעת קביעת פגישה לאורית בוואטסאפ](https://claude.ai/code/session_01AuoNtEiqZYbZW2qrMdk1yY) | ? |  |
 | 2026-11-12 | [חיבור Claude Code לאינסטגרם](https://claude.ai/code/session_01AuoNtJxXBM4Pioi6Cuze9R) | ? |  |
 | 2026-11-12 | [Claude for Google Workspace תוסף](https://claude.ai/code/session_01AuoNtGVats7TdCMtcsk6im) | ? |  |
 | 2026-11-09 | [רענון עץ השיחות ב-VS Code](https://claude.ai/code/session_01AuoNtJb27bqmL7oidJPi7J) | ? |  |
@@ -278,6 +433,387 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
+| 2026-12-18 | [טבלת ייצוגים · גרסה ויזואלית](https://claude.ai/code/session_01AuoNtFA94w2z3tCcFspwou) | ? |  |
+| 2026-12-18 | [yeshayahu-hazy-scott](https://claude.ai/code/session_01AuoNtH6kyoxNoaTQJRpMYw) | ? |  |
+| 2026-12-18 | [yeshayahu-lovely-sutherland](https://claude.ai/code/session_01AuoNtGZPb9jGKyA4F5Wv8S) | ? |  |
+| 2026-12-18 | [yeshayahu-crispy-valley](https://claude.ai/code/session_01AuoNtH4yaQBUJ6STqN7M7P) | ? |  |
+| 2026-12-18 | [רכישת ANT לפי ההמלצה](https://claude.ai/code/session_01AuoNtEFtKTWm5UfnfnXWKK) | ? |  |
+| 2026-12-18 | [סרגל הכלים בדפדפן הנייד](https://claude.ai/code/session_01AuoNtG87Z1qgzvpMfS6Nkw) | ? |  |
+| 2026-12-18 | [חיבור למחשב הנייח](https://claude.ai/code/session_01AuoNtHqu3XbVgVLrErF5wD) | ? |  |
+| 2026-12-17 | [תוויות לא פוטנציאליים ב-CRM](https://claude.ai/code/session_01AuoNtHVPmKpr1jbDAUxDow) | ? |  |
+| 2026-12-17 | [תיקיית מועמדי לקוחות שנדחו](https://claude.ai/code/session_01AuoNtFNdQCeucApc73zdRz) | ? |  |
+| 2026-12-17 | [סדרות המיילים לנרשמים1](https://claude.ai/code/session_01AuoNtFYVj68mVDdPox5iea) | ? |  |
+| 2026-12-17 | [מייל לכל קבוצות התפוצה](https://claude.ai/code/session_01AuoNtFognZv2f69mLnLwSB) | ? |  |
+| 2026-12-17 | [Doronyodan.com browser session](https://claude.ai/code/session_01AuoNtHg7zPbuqa96mj1YEh) | ? |  |
+| 2026-12-17 | [קישור להסכם עם נועם שואר](https://claude.ai/code/session_01AuoNtHK8NbfLiUy5VDN1at) | ? |  |
+| 2026-12-17 | [הכנת פגישה עם דורון1](https://claude.ai/code/session_01AuoNtFYXxcL6tTTfHdHvoA) | ? |  |
+| 2026-12-17 | [הכנת פגישה עם דורון](https://claude.ai/code/session_01AuoNtHSGEhz2C1F9T8Cxqa) | ? |  |
+| 2026-12-17 | [מכירת SXLF וקניית ANT](https://claude.ai/code/session_01AuoNtEiELXjemGKixv1tCi) | ? |  |
+| 2026-12-17 | [סדרות המיילים לנרשמים](https://claude.ai/code/session_01AuoNtHJKkmb2XDRV6RVWQ4) | ? |  |
+| 2026-12-17 | [פרקטיקת בוקר על חמלה2](https://claude.ai/code/session_01AuoNtK4mj9HTEirK7rNwEj) | ? |  |
+| 2026-12-17 | [שיחות שנעלמו ותכנון השבוע1](https://claude.ai/code/session_01AuoNtEvcUJTW21b2VZ8kad) | ? |  |
+| 2026-12-17 | [מערכת משלוח לחבר1](https://claude.ai/code/session_01AuoNtJsP7k7ZwPkxUAJchx) | ? |  |
+| 2026-12-17 | [פרקטיקת בוקר על חמלה1](https://claude.ai/code/session_01AuoNtGRNPXdmQTKrxfBsrr) | ? |  |
+| 2026-12-17 | [מהירות הקלדה קולית](https://claude.ai/code/session_01AuoNtEVKCuAhFgwmCBGayD) | ? |  |
+| 2026-12-17 | [שיחות שנעלמו ותכנון השבוע](https://claude.ai/code/session_01AuoNtEhpJA7grmuVEkAWsH) | ? |  |
+| 2026-12-16 | [החלפת SS SP ל-ANT ב-IBKR](https://claude.ai/code/session_01AuoNtF9fJT8RDMawVFfoz7) | ? |  |
+| 2026-12-16 | [נתונים חסרים של רוני ואיציק1](https://claude.ai/code/session_01AuoNtEGwKcMunTQmnhUvDW) | ? |  |
+| 2026-12-16 | [פרקטיקת בוקר על חמלה](https://claude.ai/code/session_01AuoNtFWujorVznTWjrfvBY) | ? |  |
+| 2026-12-16 | [מערכת משלוח לחבר](https://claude.ai/code/session_01AuoNtETKuckJ3d8zWe2mbj) | ? |  |
+| 2026-12-16 | [הסכם ניב ונתן · שיתוף מסמך ההצעות לשיפור](https://claude.ai/code/session_01AuoNtFG9yWdPa2QarKHUgp) | ? |  |
+| 2026-12-16 | [איש קשר לג'ימייל](https://claude.ai/code/session_01AuoNtGkFgk91rym94ZXQ75) | ? |  |
+| 2026-12-16 | [מוצרי מידע זולים למכירה3](https://claude.ai/code/session_01AuoNtJZtQAephrvLPJuyiH) | ? |  |
+| 2026-12-16 | [הסכם niv-esign והצעות לשיפור1](https://claude.ai/code/session_01AuoNtERvKdoytB38v3kLBw) | ? |  |
+| 2026-12-16 | [הסכם niv-esign והצעות לשיפור](https://claude.ai/code/session_01AuoNtJSXPavL9szd1fJJf5) | ? |  |
+| 2026-12-16 | [עריכה בקנבה](https://claude.ai/code/session_01AuoNtJQvu2GMF7dmjAdsGK) | ? |  |
+| 2026-12-16 | [המרות של יואב מרקוביץ3](https://claude.ai/code/session_01AuoNtJLNp4ER1ziTHvJkvk) | ? |  |
+| 2026-12-16 | [איחוד שתי תמונות לסיפור](https://claude.ai/code/session_01AuoNtJianK6a4oV7P8Pi2q) | ? |  |
+| 2026-12-16 | [איש ביקורתי ונערה מחייכת](https://claude.ai/code/session_01AuoNtFQjA6rJWb3WZv5vBf) | ? |  |
+| 2026-12-16 | [תיקיית מסמכים חשבונאיים בדרייב](https://claude.ai/code/session_01AuoNtHC6hcLJwLzd5kZqxk) | ? |  |
+| 2026-12-16 | [ערנות והודעות מיותרות](https://claude.ai/code/session_01AuoNtFpLjTRsABSedgaJP6) | ? |  |
+| 2026-12-16 | [גאנט לקוחות לפי חודשים4](https://claude.ai/code/session_01AuoNtFnuer9Sxdz4yEuKYz) | ? |  |
+| 2026-12-16 | [מוצרי מידע זולים למכירה2](https://claude.ai/code/session_01AuoNtEUN9tSe5yU2ZTxE1t) | ? |  |
+| 2026-12-16 | [נתונים חסרים של רוני ואיציק](https://claude.ai/code/session_01AuoNtGhHbziCKzCz8G17tL) | ? |  |
+| 2026-12-15 | [המרות של יואב מרקוביץ2](https://claude.ai/code/session_01AuoNtJ3RLhEUQPwKnQNMqp) | ? |  |
+| 2026-12-15 | [המרות של יואב מרקוביץ1](https://claude.ai/code/session_01AuoNtF5Du6PMPy6zqQ4612) | ? |  |
+| 2026-12-15 | [אייל דסאו צפריר ורוני כהן](https://claude.ai/code/session_01AuoNtGXCsdDU5mkw6Ep3uD) | ? |  |
+| 2026-12-15 | [שיטת סוויץ' לשיווק קורסים3](https://claude.ai/code/session_01AuoNtEL74nSqafK85SJfRe) | ? |  |
+| 2026-12-15 | [עוצמת קול חלשה בזום](https://claude.ai/code/session_01AuoNtHtnBhjLFqvukatwt5) | ? |  |
+| 2026-12-15 | [שיטת סוויץ' לשיווק קורסים2](https://claude.ai/code/session_01AuoNtF29rCnGci78WhfTsp) | ? |  |
+| 2026-12-15 | [שיטת סוויץ' לשיווק קורסים1](https://claude.ai/code/session_01AuoNtJRTethpf54BpCfD64) | ? |  |
+| 2026-12-15 | [הזמנת עבודה משכית](https://claude.ai/code/session_01AuoNtEwJQSYcV9mXdsHAA6) | ? |  |
+| 2026-12-15 | [שיחת פולואפ משכית](https://claude.ai/code/session_01AuoNtEyAmevS1VmtiugTDi) | ? |  |
+| 2026-12-15 | [מפת שיחה עם סאני](https://claude.ai/code/session_01AuoNtF6RqTGK7N5ZYGnUYt) | ? |  |
+| 2026-12-15 | [הזמנת עבודה לאלמוג ואור1](https://claude.ai/code/session_01AuoNtHnf5wwzJfg7heiQLB) | ? |  |
+| 2026-12-15 | [הזמנת עבודה לאלמוג ואור](https://claude.ai/code/session_01AuoNtEpxef5jhYCgNVanM7) | ? |  |
+| 2026-12-15 | [הזמנת עבודה לאלמוג ואור](https://claude.ai/code/session_01AuoNtFFQLHp2sLqPbczMmG) | ? |  |
+| 2026-12-15 | [שורות פתיחה לפוסטים בפייסבוק1](https://claude.ai/code/session_01AuoNtESuc9nfTat4tS8qGQ) | ? |  |
+| 2026-12-15 | [ביטול פגישה עם רונית פוגל](https://claude.ai/code/session_01AuoNtGwHiETX84hfMo9d1L) | ? |  |
+| 2026-12-15 | [שורות פתיחה לפוסטים בפייסבוק](https://claude.ai/code/session_01AuoNtH2XywsqpYbPkD13yd) | ? |  |
+| 2026-12-15 | [שחזור מסמך Google לגרסה קודמת](https://claude.ai/code/session_01AuoNtHSSuctt8V73EM3PFW) | ? |  |
+| 2026-12-15 | [שאלה על תיקיות](https://claude.ai/code/session_01AuoNtGoj3bu6UEUqiaNugT) | ? |  |
+| 2026-12-15 | [מסמך Google Docs](https://claude.ai/code/session_01AuoNtHgjP5dpMKNdh59zPE) | ? |  |
+| 2026-12-15 | [מעקב לאלכס מ-20 בינואר](https://claude.ai/code/session_01AuoNtGnFjxz3gfQUeGY3VG) | ? |  |
+| 2026-12-15 | [המרות של יואב מרקוביץ](https://claude.ai/code/session_01AuoNtGvpgaBdPVfGRFMFfq) | ? |  |
+| 2026-12-15 | [גאנט לקוחות לפי חודשים3](https://claude.ai/code/session_01AuoNtHQHvEnnsCZbzc3bFf) | ? |  |
+| 2026-12-15 | [גאנט לקוחות לפי חודשים2](https://claude.ai/code/session_01AuoNtH6uQyayyGujUzzbbR) | ? |  |
+| 2026-12-15 | [גאנט לקוחות לפי חודשים1](https://claude.ai/code/session_01AuoNtEWrytnppFmAQcGQCL) | ? |  |
+| 2026-12-15 | [אפליקציית המדדים בטלפון](https://claude.ai/code/session_01AuoNtG1zTN4E372d65gHg2) | ? |  |
+| 2026-12-15 | [גאנט לקוחות לפי חודשים](https://claude.ai/code/session_01AuoNtHLSkV25wSskTcf42H) | ? |  |
+| 2026-12-14 | [הרצאת אסדו בכנס](https://claude.ai/code/session_01AuoNtGLBM35GBG4s1FN2Hz) | ? |  |
+| 2026-12-14 | [הכנה לשיחת פולואפ עם תום2](https://claude.ai/code/session_01AuoNtG2vmnw53VVRT6QNzz) | ? |  |
+| 2026-12-14 | [הכנה לשיחת פולואפ עם תום1](https://claude.ai/code/session_01AuoNtG2UVEytevXQSqNY1o) | ? |  |
+| 2026-12-14 | [הכנה לשיחת פולואפ עם תום](https://claude.ai/code/session_01AuoNtGisrGVx1QmnBENBix) | ? |  |
+| 2026-12-14 | [ניצול המכסה השבועית הנותרת1](https://claude.ai/code/session_01AuoNtHgXEU8PQ3nERcugT2) | ? |  |
+| 2026-12-14 | [נוסחים מאושרים במסמך Google](https://claude.ai/code/session_01AuoNtJGX8N96vAdA3JUw2q) | ? |  |
+| 2026-12-14 | [תיקיית מועמדת ללקוח למשכית1](https://claude.ai/code/session_01AuoNtHFDUH16wZ1NJsWtbh) | ? |  |
+| 2026-12-14 | [למה זה מופיע כמה פעמים](https://claude.ai/code/session_01AuoNtEVj1fs8FgkgU252ew) | ? |  |
+| 2026-12-14 | [תיקיית מועמדת ללקוח למשכית](https://claude.ai/code/session_01AuoNtFUdokHBQSXQDLv6Vt) | ? |  |
+| 2026-12-14 | [ניצול המכסה השבועית הנותרת](https://claude.ai/code/session_01AuoNtGqBrFx6DrCiVqn7yP) | ? |  |
+| 2026-12-14 | [משבצות גמישות בגוגל קלנדר](https://claude.ai/code/session_01AuoNtJeBdG73Tpqs4VjK4R) | ? |  |
+| 2026-12-14 | [קבצים ישנים בשולחן העבודה](https://claude.ai/code/session_01AuoNtErUSVUYwMQ4e3mC2A) | ? |  |
+| 2026-12-14 | [משימות פתוחות של מור יורשנסקי3](https://claude.ai/code/session_01AuoNtFKGFj8vKAigjHr1DV) | ? |  |
+| 2026-12-14 | [Duet בג'ימייל](https://claude.ai/code/session_01AuoNtFqg6r6jntUzbW95YM) | ? |  |
+| 2026-12-14 | [משימות פתוחות של מור יורשנסקי1](https://claude.ai/code/session_01AuoNtFoztngKjqAFK3pdPS) | ? |  |
+| 2026-12-14 | [משימות פתוחות של מור יורשנסקי2](https://claude.ai/code/session_01AuoNtJKKJh4uTpYKfFUaiT) | ? |  |
+| 2026-12-14 | [סיכום שיחה עם סיגלית סובל1](https://claude.ai/code/session_01AuoNtH3FPeA8sdk8gqZ6nh) | ? |  |
+| 2026-12-14 | [סיכום שיחה עם סיגלית סובל](https://claude.ai/code/session_01AuoNtHYbyqBgB3oP7Wmfr9) | ? |  |
+| 2026-12-14 | [משימות פתוחות של מור יורשנסקי](https://claude.ai/code/session_01AuoNtJHSwoWMNLUYNCXX9Z) | ? |  |
+| 2026-12-14 | [תיקיית הסכמים של נועם שואר1](https://claude.ai/code/session_01AuoNtJqKMG63815v5YSTSK) | ? |  |
+| 2026-12-14 | [פוסט יומי בפייסבוק ומאגר תמונות3](https://claude.ai/code/session_01AuoNtJFAmq311rE2jefrCu) | ? |  |
+| 2026-12-14 | [מוצרי מידע זולים למכירה](https://claude.ai/code/session_01AuoNtH9UCF11hFnVx4ij2S) | ? |  |
+| 2026-12-14 | [שיחת פולואפ עם רוני כהן1](https://claude.ai/code/session_01AuoNtEVQRL51oLSopoPAXj) | ? |  |
+| 2026-12-13 | [טלפרומפטר · אפליקציה לטלפון](https://claude.ai/code/session_01AuoNtGFfjA3mwNmgwJY5K3) | ? |  |
+| 2026-12-13 | [שיטת הצי האמריקני לשינון נהלים](https://claude.ai/code/session_01AuoNtGpAqXRo7ae4E3uLRG) | ? |  |
+| 2026-12-13 | [מוצרי מידע זולים למכירה1](https://claude.ai/code/session_01AuoNtJ5dXx7GjvpgshhdaE) | ? |  |
+| 2026-12-13 | [קיבוע פוסט בעמודת הפוסטים1](https://claude.ai/code/session_01AuoNtK1byG59bfpb8Er6Mu) | ? |  |
+| 2026-12-13 | [שיחה על ההסכם עם נועם1](https://claude.ai/code/session_01AuoNtG7uA7s6nFKM5VJ7i2) | ? |  |
+| 2026-12-13 | [שיחה על ההסכם עם נועם](https://claude.ai/code/session_01AuoNtGp67u3GYiSvY3cgib) | ? |  |
+| 2026-12-13 | [וירוס בטלפון דרך יוטיוב](https://claude.ai/code/session_01AuoNtHpp4FqTtBhqe7enDy) | ? |  |
+| 2026-12-13 | [הזמנת עבודה לרוני כהן1](https://claude.ai/code/session_01AuoNtJd7P5GHpDN6w2ZQ6G) | ? |  |
+| 2026-12-13 | [הזמנת עבודה לרוני כהן](https://claude.ai/code/session_01AuoNtJmQSj7rtHsMEtnune) | ? |  |
+| 2026-12-13 | [מפת השיחה עם רוני](https://claude.ai/code/session_01AuoNtFHdmNWxJhP7CShWWb) | ? |  |
+| 2026-12-13 | [פוסט יומי בפייסבוק ומאגר תמונות2](https://claude.ai/code/session_01AuoNtEXk46CjD469jkfcoe) | ? |  |
+| 2026-12-13 | [פוסט יומי בפייסבוק ומאגר תמונות1](https://claude.ai/code/session_01AuoNtHLSzWRR4PD1nZNxCg) | ? |  |
+| 2026-12-13 | [תיקיית ערן רחמני2](https://claude.ai/code/session_01AuoNtESnuyAJsQHNgFfBTc) | ? |  |
+| 2026-12-13 | [פוסט יומי בפייסבוק ומאגר תמונות](https://claude.ai/code/session_01AuoNtFv42gADxGps5fR2jx) | ? |  |
+| 2026-12-13 | [דחיית פגישה עם אלכס לפברואר](https://claude.ai/code/session_01AuoNtGWMGxoPJcBjYj7woj) | ? |  |
+| 2026-12-13 | [שיוך הקורס של צחי רבאל](https://claude.ai/code/session_01AuoNtHbVNK7gmdDAqWbgcd) | ? |  |
+| 2026-12-13 | [תיקיית הסכמים של נועם שואר](https://claude.ai/code/session_01AuoNtGq4R1RTY2HCy5Nka2) | ? |  |
+| 2026-12-13 | [שיחת פולואפ עם רוני כהן](https://claude.ai/code/session_01AuoNtK4GUGiMw744pbWG9T) | ? |  |
+| 2026-12-13 | [תיקיית ערן רחמני1](https://claude.ai/code/session_01AuoNtEksM7fN3dE594ii3p) | ? |  |
+| 2026-12-13 | [מוצרים דומים למפת שיחות](https://claude.ai/code/session_01AuoNtEyikcGmswVxVJSev3) | ? |  |
+| 2026-12-13 | [תיקיית ערן רחמני](https://claude.ai/code/session_01AuoNtEPXDEqNrFRTYVexKU) | ? |  |
+| 2026-12-13 | [קיבוע פוסט בעמודת הפוסטים](https://claude.ai/code/session_01AuoNtFP9AoLa9FApDTGiRC) | ? |  |
+| 2026-12-11 | [המשך שיחה4](https://claude.ai/code/session_01AuoNtG4SYdn2EXiUcGzbrR) | ? |  |
+| 2026-12-11 | [אייקון תקן את קלוד בטלפון](https://claude.ai/code/session_01AuoNtEjiPNC1AR6mfhfi1d) | ? |  |
+| 2026-12-11 | [חיבור לנייח](https://claude.ai/code/session_01AuoNtEeNR7PX9kN5m9bmbk) | ? |  |
+| 2026-12-11 | [חיווי התקדמות בשיחת המשך](https://claude.ai/code/session_01AuoNtFdQAG81SMA8wo64RD) | ? |  |
+| 2026-12-11 | [TeamViewer בתיקיית הורדות1](https://claude.ai/code/session_01AuoNtEre7fZw2EQMTmWHum) | ? |  |
+| 2026-12-11 | [הסתרת החלון בהגדרות התוכנה](https://claude.ai/code/session_01AuoNtHty5zcEB4ypXXqqVp) | ? |  |
+| 2026-12-11 | [rc-test](https://claude.ai/code/session_01AuoNtHj3JNpvzSCD6k4mWN) | ? |  |
+| 2026-12-11 | [המשך שיחה3](https://claude.ai/code/session_01AuoNtEdvPgTd43Rg8GJB2g) | ? |  |
+| 2026-12-11 | [משוב על משימות מאתמול](https://claude.ai/code/session_01AuoNtHfdQKo6BtDEvY1imR) | ? |  |
+| 2026-12-11 | [TeamViewer בתיקיית הורדות](https://claude.ai/code/session_01AuoNtGAmJVFJCT2A6SX4Tf) | ? |  |
+| 2026-12-11 | [פייסבוק · תקלות פרסום ופתרון + לקוח: נועם שואר · תשובות לתיקוני ההסכם](https://claude.ai/code/session_01AuoNtF9TeBMZm4Prhaqm1t) | ? |  |
+| 2026-12-10 | [תוכנית תוכן שבועית ומחסנית חודשיים](https://claude.ai/code/session_01AuoNtExYKPgutV2NWKfyKB) | ? |  |
+| 2026-12-10 | [מפת השיחה עם משכית](https://claude.ai/code/session_01AuoNtH9tF7W77kJJW2cyMc) | ? |  |
+| 2026-12-10 | [כותרות לשליחה למחר בבוקר2](https://claude.ai/code/session_01AuoNtGcg2pNa2LBKRVAD6q) | ? |  |
+| 2026-12-10 | [ענבל וקביעת הפגישה](https://claude.ai/code/session_01AuoNtGcCm7hCzp2ZQrrj2t) | ? |  |
+| 2026-12-10 | [כלי תיאום פגישה לחוף המזרחי](https://claude.ai/code/session_01AuoNtGLWwQtoviKRE1Unds) | ? |  |
+| 2026-12-10 | [כותרות לשליחה למחר בבוקר1](https://claude.ai/code/session_01AuoNtJQQPngCwhTJoyWvJg) | ? |  |
+| 2026-12-10 | [כותרות לשליחה למחר בבוקר](https://claude.ai/code/session_01AuoNtEgRwRvrTG3fCQRhrB) | ? |  |
+| 2026-12-10 | [משמעות נסקפה במייל](https://claude.ai/code/session_01AuoNtEPpp1C67ZbVrdv5yo) | ? |  |
+| 2026-12-10 | [מערכת משלוח לחבר](https://claude.ai/code/session_01AuoNtF8XaceFzznbru3VLB) | ? |  |
+| 2026-12-10 | [גליון 5 מיילים למשב2](https://claude.ai/code/session_01AuoNtFsJa92K6HrEosr2RV) | ? |  |
+| 2026-12-10 | [גליון 5 מיילים למשב1](https://claude.ai/code/session_01AuoNtJisf6dXtwoEVJL6UJ) | ? |  |
+| 2026-12-10 | [גליון 5 מיילים למשב](https://claude.ai/code/session_01AuoNtHCXk7hJoVUkAhvfxp) | ? |  |
+| 2026-12-10 | [10 המיילים הבאים11](https://claude.ai/code/session_01AuoNtGsmPYdz5Hod51JkYY) | ? |  |
+| 2026-12-10 | [שינוי מועד פגישה עם ארי](https://claude.ai/code/session_01AuoNtJxLGYuRTwSVUMAPvx) | ? |  |
+| 2026-12-10 | [10 המיילים הבאים10](https://claude.ai/code/session_01AuoNtJErvWYhTKnDjBQXu8) | ? |  |
+| 2026-12-10 | [10 המיילים הבאים9](https://claude.ai/code/session_01AuoNtGPciBpipZcE5KwqtN) | ? |  |
+| 2026-12-10 | [10 המיילים הבאים8](https://claude.ai/code/session_01AuoNtHHPwEcvDudCm96ce7) | ? |  |
+| 2026-12-10 | [משימות הבאות של מנהל המדיה](https://claude.ai/code/session_01AuoNtHreCM183VsDZ63nnF) | ? |  |
+| 2026-12-09 | [פגישה עם אלה](https://claude.ai/code/session_01AuoNtHhFeNf8v2MR72yx7w) | ? |  |
+| 2026-12-09 | [מערכת הכנה והפצת מדיה6](https://claude.ai/code/session_01AuoNtFN3Baey9v2YVkMBco) | ? |  |
+| 2026-12-09 | [התקנת IraAI כ-Skill ב-ChatGPT](https://claude.ai/code/session_01AuoNtGHB22388DFgPWed7w) | ? |  |
+| 2026-12-09 | [מפת בית ו-VPS עם Tailscale](https://claude.ai/code/session_01AuoNtF8mDq4AYJ5fTBeLBn) | ? |  |
+| 2026-12-09 | [אחסון סיסמאות מקוון מאובטח](https://claude.ai/code/session_01AuoNtGxpje7zu3BsGpJTrT) | ? |  |
+| 2026-12-09 | [השהיית עבודה לפגישת זום](https://claude.ai/code/session_01AuoNtHctTStacT9k6FT3Xw) | ? |  |
+| 2026-12-09 | [מערכת הכנה והפצת מדיה5](https://claude.ai/code/session_01AuoNtGmcoVMK6C8Za8K6Ky) | ? |  |
+| 2026-12-09 | [מערכת הכנה והפצת מדיה4](https://claude.ai/code/session_01AuoNtGooWMsAsD4c1fk66b) | ? |  |
+| 2026-12-09 | [פגישה עם רוני ביומן1](https://claude.ai/code/session_01AuoNtJ1CtcUXdDhs9wYNjB) | ? |  |
+| 2026-12-09 | [10 המיילים הבאים7](https://claude.ai/code/session_01AuoNtK4yNxTESkGjNNAVN3) | ? |  |
+| 2026-12-09 | [10 המיילים הבאים6](https://claude.ai/code/session_01AuoNtHZX4LegfpQo4CZ7uP) | ? |  |
+| 2026-12-09 | [פגישה עם רוני ביומן](https://claude.ai/code/session_01AuoNtGQM87jtXwD141PDrX) | ? |  |
+| 2026-12-09 | [סקיל יוטיוב לצפיות2](https://claude.ai/code/session_01AuoNtFpcc3CfVt44yTXQz3) | ? |  |
+| 2026-12-09 | [מערכת הכנה והפצת מדיה](https://claude.ai/code/session_01AuoNtHSmWNaXMQ5VrDXKAH) | ? |  |
+| 2026-12-08 | [חיפוש שאלון של רוני](https://claude.ai/code/session_01AuoNtEPj77ANNQ2RpbjCiX) | ? |  |
+| 2026-12-08 | [יציאה מהקבוצה](https://claude.ai/code/session_01AuoNtJhs8Mfcf8JKUVynDG) | ? |  |
+| 2026-12-08 | [סקיל יוטיוב לצפיות1](https://claude.ai/code/session_01AuoNtGYRYXcroFCam6ZCWV) | ? |  |
+| 2026-12-08 | [מיקום הדומיין doronyodan.com1](https://claude.ai/code/session_01AuoNtFMKmt5cTahT5ntiNr) | ? |  |
+| 2026-12-08 | [יכולות לחיסכון בזמן בעסק](https://claude.ai/code/session_01AuoNtFuKcpdv2W8XtExdNB) | ? |  |
+| 2026-12-08 | [מערכת הכנה והפצת מדיה3](https://claude.ai/code/session_01AuoNtEjQnQRwbBNoRE8VKf) | ? |  |
+| 2026-12-08 | [מיקום הדומיין doronyodan.com](https://claude.ai/code/session_01AuoNtGiQ4pweHSWhZqgSv3) | ? |  |
+| 2026-12-08 | [10 המיילים הבאים4](https://claude.ai/code/session_01AuoNtHhazPbuqa96mj1YEh) | ? |  |
+| 2026-12-08 | [מערכת הכנה והפצת מדיה2](https://claude.ai/code/session_01AuoNtJeHpQUtaMtkyBgiY1) | ? |  |
+| 2026-12-08 | [אנשי קשר חיוניים ב-Google Cloud](https://claude.ai/code/session_01AuoNtEwYnQREQw9GrqYjhY) | ? |  |
+| 2026-12-08 | [מצב מאגר הסיפורים](https://claude.ai/code/session_01AuoNtEZxkhQ11FbaWk9SsY) | ? |  |
+| 2026-12-08 | [10 המיילים הבאים3](https://claude.ai/code/session_01AuoNtF3rnoygQkaABr5ZxT) | ? |  |
+| 2026-12-08 | [מערכת הכנה והפצת מדיה1](https://claude.ai/code/session_01AuoNtJ7p1KvZUBHtRbaBnH) | ? |  |
+| 2026-12-08 | [10 המיילים הבאים2](https://claude.ai/code/session_01AuoNtGwkVwSQJ3h27YA1K8) | ? |  |
+| 2026-12-08 | [תיקיית גידי איזנשטיין באינבוקס](https://claude.ai/code/session_01AuoNtGQt7vW7zjc9gWugxe) | ? |  |
+| 2026-12-08 | [סקיל אינסטגרם2](https://claude.ai/code/session_01AuoNtJiTboWjKyKmj4gXgt) | ? |  |
+| 2026-12-08 | [פולואפ עם משה בר נס](https://claude.ai/code/session_01AuoNtF4zkv4Ag4hvzuH5bm) | ? |  |
+| 2026-12-08 | [ניהול סקילים למדיה1](https://claude.ai/code/session_01AuoNtHNPKtiNiSvz1Cxe8s) | ? |  |
+| 2026-12-08 | [סקיל אינסטגרם1](https://claude.ai/code/session_01AuoNtF7udFMvKLwsNTkSwh) | ? |  |
+| 2026-12-08 | [ניהול סקילים למדיה](https://claude.ai/code/session_01AuoNtHPu7b2xk1YuxZV2j4) | ? |  |
+| 2026-12-08 | [הודעה שלא מתפרסמת](https://claude.ai/code/session_01AuoNtGBm5SMYgTyECyvxLd) | ? |  |
+| 2026-12-08 | [10 המיילים הבאים1](https://claude.ai/code/session_01AuoNtJnQEihhKucHN1gry5) | ? |  |
+| 2026-12-08 | [10 המיילים הבאים](https://claude.ai/code/session_01AuoNtJBC9cnm9CRqcSPmDH) | ? |  |
+| 2026-12-08 | [סקיל יוטיוב לצפיות](https://claude.ai/code/session_01AuoNtFk5FHJjixhe38ENNg) | ? |  |
+| 2026-12-08 | [סקיל אימייל מרקטינג7](https://claude.ai/code/session_01AuoNtGhZDUEsoKr51cWq3M) | ? |  |
+| 2026-12-08 | [סקיל אינסטגרם](https://claude.ai/code/session_01AuoNtJQe2pdF2odAjj9Uch) | ? |  |
+| 2026-12-07 | [קישוקים לאחסון בחינם](https://claude.ai/code/session_01AuoNtK1FdzQZFcTgPH4MJS) | ? |  |
+| 2026-12-07 | [סקיל פייסבוק1](https://claude.ai/code/session_01AuoNtFmxMgqb84Eac3efh4) | ? |  |
+| 2026-12-07 | [תצוגת שעון Garmin באימון תלייה](https://claude.ai/code/session_01AuoNtHpC7F4Nqo3HAW5KFp) | ? |  |
+| 2026-12-07 | [סקיל אימייל מרקטינג6](https://claude.ai/code/session_01AuoNtJwpmUavcCGnZoKW8S) | ? |  |
+| 2026-12-07 | [סקיל אימייל מרקטינג5](https://claude.ai/code/session_01AuoNtExHBvE63cEfx4dmGG) | ? |  |
+| 2026-12-07 | [הזמנה ליומן לאירוע עם שולמית](https://claude.ai/code/session_01AuoNtEy1LrTKr6jFY3HBsG) | ? |  |
+| 2026-12-07 | [מחקר הוק לארי](https://claude.ai/code/session_01AuoNtELyRAE4rpLMR7SCBk) | ? |  |
+| 2026-12-07 | [סקיל אימייל מרקטינג4](https://claude.ai/code/session_01AuoNtHLdAeCAVLHum1NmiA) | ? |  |
+| 2026-12-07 | [סקיל פייסבוק](https://claude.ai/code/session_01AuoNtH24T5jUYinf8BabwS) | ? |  |
+| 2026-12-07 | [פגישה עם סיגלית סובל סביון](https://claude.ai/code/session_01AuoNtJxM1eaVbpCYaS28mo) | ? |  |
+| 2026-12-07 | [תיקיות לקוח דורון וציון בג'ימייל](https://claude.ai/code/session_01AuoNtJ5BkXytYQ3n5an173) | ? |  |
+| 2026-12-07 | [תיקיית לקוח ציון שלוסברג8](https://claude.ai/code/session_01AuoNtHGSPcUAnBRzrmW1X2) | ? |  |
+| 2026-12-07 | [תיקיית לקוח ציון שלוסברג7](https://claude.ai/code/session_01AuoNtGezguyjpy2Zvf63S1) | ? |  |
+| 2026-12-07 | [סקיל אימייל מרקטינג3](https://claude.ai/code/session_01AuoNtFQsqMJtMWHD71SWpz) | ? |  |
+| 2026-12-07 | [סקיל מדיה חברתית נפרד ממיילים3](https://claude.ai/code/session_01AuoNtFiiPZSAWVZdTcS4Wh) | ? |  |
+| 2026-12-06 | [הודעות מעורבבות בין ארי לציון](https://claude.ai/code/session_01AuoNtFhSkMa2U9UTfwbmKE) | ? |  |
+| 2026-12-06 | [מחלוקת על החזר חבילת השעות](https://claude.ai/code/session_01AuoNtJGi3T9W9FytDsikXT) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג6](https://claude.ai/code/session_01AuoNtGPrMH79S29MFudGmy) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג5](https://claude.ai/code/session_01AuoNtJ9EqX2yS4En6wwRVj) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג4](https://claude.ai/code/session_01AuoNtGS9m2NT3smuAgsjA2) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג3](https://claude.ai/code/session_01AuoNtF1mHXT1sB1iDBym8p) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג2](https://claude.ai/code/session_01AuoNtEQ9QqRXDvTe4w52X2) | ? |  |
+| 2026-12-06 | [אפליקציה במקום Calendly1](https://claude.ai/code/session_01AuoNtJDucif7qk8VXku8kF) | ? |  |
+| 2026-12-06 | [ארגון מאגר המיילים7](https://claude.ai/code/session_01AuoNtHBcS9PMz3APuGo6Rt) | ? |  |
+| 2026-12-06 | [סקיל מדיה חברתית נפרד ממיילים2](https://claude.ai/code/session_01AuoNtJWGdNUd67YqubcDh2) | ? |  |
+| 2026-12-06 | [סקיל אימייל מרקטינג2](https://claude.ai/code/session_01AuoNtJdTxnqXpnv6D1iX3Z) | ? |  |
+| 2026-12-06 | [אוטומציה בדפדפן עם דורון](https://claude.ai/code/session_01AuoNtG4tLFtjDEkeDNDd4f) | ? |  |
+| 2026-12-06 | [סקיל אימייל מרקטינג1](https://claude.ai/code/session_01AuoNtFgddLNpQPj35jStij) | ? |  |
+| 2026-12-06 | [אוטומציה בדפדפן Chrome](https://claude.ai/code/session_01AuoNtGW1Se3YokSWv5SLXT) | ? |  |
+| 2026-12-06 | [סקיל מדיה חברתית נפרד ממיילים1](https://claude.ai/code/session_01AuoNtHHPh7c4WYTvQZh9A4) | ? |  |
+| 2026-12-06 | [תיקיית לקוח ציון שלוסברג1](https://claude.ai/code/session_01AuoNtJwj4Bxs9yDNTstLyC) | ? |  |
+| 2026-12-06 | [סקיל מדיה חברתית נפרד ממיילים](https://claude.ai/code/session_01AuoNtF3Ga4Poo3noJL2CCP) | ? |  |
+| 2026-12-06 | [אפליקציה במקום Calendly](https://claude.ai/code/session_01AuoNtHgR3EbaLrnanK2hmg) | ? |  |
+| 2026-12-06 | [Browser automation instructions for resume](https://claude.ai/code/session_01AuoNtHdszXjj7AQmnCm8Yn) | ? |  |
+| 2026-12-06 | [רשימת מכתבי גארי הלברט](https://claude.ai/code/session_01AuoNtGNRXtg74D7PjM7b2n) | ? |  |
+| 2026-12-06 | [הזמנה מעודכנת לציון](https://claude.ai/code/session_01AuoNtEjk8C87vxgN6LzDZB) | ? |  |
+| 2026-12-06 | [ארגון מאגר המיילים6](https://claude.ai/code/session_01AuoNtGTT9z2BkuogLyazpK) | ? |  |
+| 2026-12-05 | [בית · ציוד חירום להפסקות חשמל](https://claude.ai/code/session_01AuoNtGGhzRWNWVxhz2tHqm) | ? |  |
+| 2026-12-05 | [אישי · רצועה לשעון גרמין Forerunner 265](https://claude.ai/code/session_01AuoNtG2K4iAx6GMeNFQ13G) | ? |  |
+| 2026-12-05 | [כלים · זיהוי תהליכים חוזרים והצעות אוטומציה (בהשראת נועם קייזר)](https://claude.ai/code/session_01AuoNtFxi1wZqxMtwngKQmn) | ? |  |
+| 2026-12-05 | [אישי · תזכורת להשעיית אודיבל כל 3 חודשים](https://claude.ai/code/session_01AuoNtHtzaZhyYKUG9a2RjM) | ? |  |
+| 2026-12-04 | [Messaggi per medico e palestra](https://claude.ai/code/session_01AuoNtJUQ1BymbXL8tzLNkT) | ? |  |
+| 2026-12-04 | [פיד מכירה באינסטגרם1](https://claude.ai/code/session_01AuoNtGixoGdCXv1gkfTVm9) | ? |  |
+| 2026-12-03 | [צמיחת התיק לאורך השנים](https://claude.ai/code/session_01AuoNtGpMk3x82LfSbXNvUJ) | ? |  |
+| 2026-12-03 | [דוח אוקטבה במייל](https://claude.ai/code/session_01AuoNtFcqBnXbTFZG2jfkDH) | ? |  |
+| 2026-12-03 | [Roni Berger meditation guide](https://claude.ai/code/session_01AuoNtFKsy1Kwej8viNvhS3) | ? |  |
+| 2026-12-03 | [תמונות לפוסטים האחרונים2](https://claude.ai/code/session_01AuoNtJwebgyWerH4s42jAr) | ? |  |
+| 2026-12-03 | [תמונות לפוסטים האחרונים1](https://claude.ai/code/session_01AuoNtJwfbXEDdxAFbJaSBg) | ? |  |
+| 2026-12-03 | [תמונות לפוסטים האחרונים](https://claude.ai/code/session_01AuoNtEteAkkX8SMvb8JX7k) | ? |  |
+| 2026-12-03 | [רוחב פס לשיחה](https://claude.ai/code/session_01AuoNtEbxZv4cuAy9byHtT3) | ? |  |
+| 2026-12-03 | [פיד מכירה באינסטגרם](https://claude.ai/code/session_01AuoNtFPQnCbvrhwPS6SikA) | ? |  |
+| 2026-12-03 | [תקיעת דפדפן Chrome](https://claude.ai/code/session_01AuoNtF19auKDzjqHZYbmMu) | ? |  |
+| 2026-12-03 | [Avviso scadenza certificato medico sportivo](https://claude.ai/code/session_01AuoNtEigdjTqPnq6HbakPZ) | ? |  |
+| 2026-12-03 | [טבלת עלויות לשעה לציון שלוסברג](https://claude.ai/code/session_01AuoNtHTKywvKgYvbtEP6NL) | ? |  |
+| 2026-12-03 | [תוכנית תוכן למדיה חברתית2](https://claude.ai/code/session_01AuoNtH1NXQZkHnccBuSC5x) | ? |  |
+| 2026-12-03 | [אפליקציה אדומה למספרים יומיים](https://claude.ai/code/session_01AuoNtFYS1ghHHaB6becen7) | ? |  |
+| 2026-12-03 | [מערכת תזמון עצמאית במקום Calendly2](https://claude.ai/code/session_01AuoNtJpBPhVKReLSXNDMpg) | ? |  |
+| 2026-12-03 | [חיבור Vidkio לפייסבוק, אינסטגרם וטיקטוק2](https://claude.ai/code/session_01AuoNtGUmH3ZC1N7GT9bvtW) | ? |  |
+| 2026-12-03 | [תיקיות לקוחות פוטנציאליים באינבוקס1](https://claude.ai/code/session_01AuoNtH1oLGHuQ7WT3f5v1Z) | ? |  |
+| 2026-12-03 | [מערכת תזמון עצמאית במקום Calendly1](https://claude.ai/code/session_01AuoNtGTHETj2gCTQGVwVD9) | ? |  |
+| 2026-12-03 | [ארגון מאגר המיילים5](https://claude.ai/code/session_01AuoNtJpUk9AFMUfrY6idH6) | ? |  |
+| 2026-12-03 | [חסימת גישה של אריאל בדרסון](https://claude.ai/code/session_01AuoNtJeisGG27ARPuiZFmm) | ? |  |
+| 2026-12-03 | [תוכנית תוכן למדיה חברתית1](https://claude.ai/code/session_01AuoNtK3R7QLFpBr9ELqgc3) | ? |  |
+| 2026-12-02 | [זליגת תקציב בפייסבוק ממומן](https://claude.ai/code/session_01AuoNtJ7gKxwNkUsiwWwUnM) | ? |  |
+| 2026-12-02 | [מערכת תזמון עצמאית במקום Calendly](https://claude.ai/code/session_01AuoNtJ452Qa8yMMaHcRVyJ) | ? |  |
+| 2026-12-02 | [חיבור Vidkio לפייסבוק, אינסטגרם וטיקטוק1](https://claude.ai/code/session_01AuoNtGf3fReggEKUdpXyMb) | ? |  |
+| 2026-12-02 | [ארגון מאגר המיילים4](https://claude.ai/code/session_01AuoNtFKcL4UkSGvVPVhimZ) | ? |  |
+| 2026-12-02 | [תיקיות לקוחות פוטנציאליים באינבוקס](https://claude.ai/code/session_01AuoNtFCLHjG8rdur1EFh4h) | ? |  |
+| 2026-12-02 | [ארגון מאגר המיילים3](https://claude.ai/code/session_01AuoNtGNxXEcp6meFTXrJr4) | ? |  |
+| 2026-12-02 | [נעילת מנוע החיפוש לגוגל](https://claude.ai/code/session_01AuoNtGwfJ7T9YSQnpUsnHk) | ? |  |
+| 2026-12-02 | [אוטומציה של שאלון בדפדפן](https://claude.ai/code/session_01AuoNtFagwKmChU3kP6uJc4) | ? |  |
+| 2026-12-02 | [רקע על אורית אלדר](https://claude.ai/code/session_01AuoNtGJbbjSJr7zfk4V6r6) | ? |  |
+| 2026-12-02 | [סיכום הפנייה של ציון שלוסברג](https://claude.ai/code/session_01AuoNtJBhRTQMMMchZVZwDd) | ? |  |
+| 2026-12-02 | [סגירת הדפדפן התקוע](https://claude.ai/code/session_01AuoNtG6ZnYEfQLS9q5KecQ) | ? |  |
+| 2026-12-02 | [ארגון מאגר המיילים2](https://claude.ai/code/session_01AuoNtEMCJNb68eMGMgaXHp) | ? |  |
+| 2026-12-02 | [ארגון מאגר המיילים1](https://claude.ai/code/session_01AuoNtH4mv8UKG8iN7HfZhh) | ? |  |
+| 2026-12-02 | [שיחה עם איגור זווגלסקי](https://claude.ai/code/session_01AuoNtH6eHfEpyB98H2ojia) | ? |  |
+| 2026-12-02 | [נגן ספוטיפיי בעמוד פרק אידן ברגר](https://claude.ai/code/session_01AuoNtHBGqUHBnfkB5pcNQB) | ? |  |
+| 2026-12-02 | [הנחיות לשיתוף מסך בזום](https://claude.ai/code/session_01AuoNtGRbXsdySPHWUczxqp) | ? |  |
+| 2026-12-02 | [משך שהותו של דורון אצלי](https://claude.ai/code/session_01AuoNtGrw2xws5ZRCrS4uPc) | ? |  |
+| 2026-12-02 | [בחירת אימיילים ל-Faolo Translations](https://claude.ai/code/session_01AuoNtGoNy5L9ZHPrpXcBck) | ? |  |
+| 2026-12-02 | [תוכנית תוכן למדיה חברתית](https://claude.ai/code/session_01AuoNtJuZqqdapiqQhr6yrz) | ? |  |
+| 2026-12-02 | [חיבור Vidkio לפרופיל פייסבוק פרטי](https://claude.ai/code/session_01AuoNtF35Qz4NkP6GewxCk7) | ? |  |
+| 2026-12-01 | [הימנון האהבה לקורינתים א' באיטלקית](https://claude.ai/code/session_01AuoNtEvFuNTGh5sAHwW8dT) | ? |  |
+| 2026-12-01 | [בניית אימיילים בכמות](https://claude.ai/code/session_01AuoNtHhDfKrfQYDcRu4e7T) | ? |  |
+| 2026-12-01 | [המייל הזה](https://claude.ai/code/session_01AuoNtJkFjuHh92JXz8xydx) | ? |  |
+| 2026-12-01 | [פוסטים בפייסבוק עם תמונות בהערות](https://claude.ai/code/session_01AuoNtEyrCKMcmQjebomwA9) | ? |  |
+| 2026-12-01 | [סידור לשוניות במסמך Google](https://claude.ai/code/session_01AuoNtGat8oyNVVjhWtjGyB) | ? |  |
+| 2026-12-01 | [שיחת המשוב עם ערן](https://claude.ai/code/session_01AuoNtEfbLaadJeTLGNKNA1) | ? |  |
+| 2026-12-01 | [שיטות גרילה להפניות לעסק](https://claude.ai/code/session_01AuoNtHWRmXtgVqoRowh33t) | ? |  |
+| 2026-12-01 | [הצעות לשיפור במסמך המשוב1](https://claude.ai/code/session_01AuoNtJcn32AwAYFU9pj4vH) | ? |  |
+| 2026-12-01 | [המהלך המכירתי של ההרצאה](https://claude.ai/code/session_01AuoNtGRR7oDuNRqyHtfXbD) | ? |  |
+| 2026-12-01 | [מדריך התקנה ל-shorts-studio1](https://claude.ai/code/session_01AuoNtJ52LEXJjUXaPV5jJS) | ? |  |
+| 2026-12-01 | [ממציא טכניקת האני החומל](https://claude.ai/code/session_01AuoNtGFdFXUZ5xD8jQRGmn) | ? |  |
+| 2026-11-30 | [מפגשי קורס צחי ביומן גוגל](https://claude.ai/code/session_01AuoNtHZRqiSAuR7PwunPoW) | ? |  |
+| 2026-11-30 | [פגישה עם יעקב ביומן](https://claude.ai/code/session_01AuoNtJvJzDRkPCVSFshrLL) | ? |  |
+| 2026-11-30 | [התבוננות אוקטבה · יום 3 (11.12) · ניקוי טקסט](https://claude.ai/code/session_01AuoNtGtLNFy4jzWbUcjGKM) | ? |  |
+| 2026-11-30 | [זמנים פנויים לפגישה בשעון ישראל](https://claude.ai/code/session_01AuoNtJoZBFT765DyqdZLFd) | ? |  |
+| 2026-11-30 | [יתרת תשלום על טיפול שיניים](https://claude.ai/code/session_01AuoNtJAn7AdAsRY5qZZaE2) | ? |  |
+| 2026-11-30 | [תחרות חנוכה של ישעיהו ריב](https://claude.ai/code/session_01AuoNtG9PxAYpYFYsfhtbcG) | ? |  |
+| 2026-11-30 | [מצגות ללקוחות חדשים מול חוזרים](https://claude.ai/code/session_01AuoNtFLGH99zustCQfy4dz) | ? |  |
+| 2026-11-30 | [Spokenly 1.5.4 ב-Windows](https://claude.ai/code/session_01AuoNtG4kPuonMQScnpPgxs) | ? |  |
+| 2026-11-30 | [סעיף 3.6 לרמי רומנובסקי](https://claude.ai/code/session_01AuoNtFDwH7oi6mPU5dWZEy) | ? |  |
+| 2026-11-29 | [קביעת פגישה עם משכית](https://claude.ai/code/session_01AuoNtHwZ7NLaGsnPQHaVEb) | ? |  |
+| 2026-11-29 | [סטודיו הפצה לרשתות1](https://claude.ai/code/session_01AuoNtHeWBhmYNiRTzRHxYE) | ? |  |
+| 2026-11-29 | [ניטור רוחב פס בשיחה](https://claude.ai/code/session_01AuoNtEbGttwik1vFEe7dwU) | ? |  |
+| 2026-11-29 | [רשימת המיילים שהביאו פניות1](https://claude.ai/code/session_01AuoNtGd7ZxssftLBy53Ty6) | ? |  |
+| 2026-11-29 | [רשימת המיילים שהביאו פניות](https://claude.ai/code/session_01AuoNtGZV3SvxueACXFKgMc) | ? |  |
+| 2026-11-29 | [סטודיו הפצה לרשתות](https://claude.ai/code/session_01AuoNtEkEQGwSk5mAqH4Jwr) | ? |  |
+| 2026-11-29 | [סיום שירות לאמנון החודש](https://claude.ai/code/session_01AuoNtF5AgRyvVzcs6kAxBG) | ? |  |
+| 2026-11-29 | [פתיחת הספר "הירך שלי קרועה"](https://claude.ai/code/session_01AuoNtFS2J8rFfCLa1LKXDJ) | ? |  |
+| 2026-11-29 | [הכתבה קולית למחשב הנייח](https://claude.ai/code/session_01AuoNtFM59Htkxu4Wyrr7PD) | ? |  |
+| 2026-11-29 | [בעיית כניסה לפגישת זום](https://claude.ai/code/session_01AuoNtFDVjJoj5zd3SdGLYQ) | ? |  |
+| 2026-11-29 | [משמעות CPM](https://claude.ai/code/session_01AuoNtEU9krg8ss8qAxPfEd) | ? |  |
+| 2026-11-29 | [צבע תיקיית המדיטציות בטלפון](https://claude.ai/code/session_01AuoNtHLBNKqtvRp4RWS9Lb) | ? |  |
+| 2026-11-28 | [ביטוי באיטלקית](https://claude.ai/code/session_01AuoNtJ1y2qbQ7haVoy6ccc) | ? |  |
+| 2026-11-28 | [עסק · זמן קבלת הלוואה בערבות מדינה (100,000 ₪)](https://claude.ai/code/session_01AuoNtFT4K6JmTX3Y3AfDBc) | ? |  |
+| 2026-11-28 | [התבוננויות · אוקטבה 11.26 - יום שני, מס' 1 - רגליים בקרקע](https://claude.ai/code/session_01AuoNtFJnyd39neQ8CDq3Mn) | ? |  |
+| 2026-11-27 | [אישי · תשובה לרואה החשבון פאולו (מקדמת מס איטליה)](https://claude.ai/code/session_01AuoNtJm6bfvKN2qzgxEo79) | ? |  |
+| 2026-11-27 | [התבוננויות · אוקטבה 11.26 - כוס מים בבוקר](https://claude.ai/code/session_01AuoNtGej4XxYXJBCsSQVWp) | ? |  |
+| 2026-11-26 | [סיום ההסכם עם אמנון](https://claude.ai/code/session_01AuoNtEorgN11HQj7v2a8zT) | ? |  |
+| 2026-11-26 | [yeshayahu-goofy-catmull](https://claude.ai/code/session_01AuoNtGSbZHf5RC8m6meME1) | ? |  |
+| 2026-11-26 | [מדריך התקנה ל-shorts-studio](https://claude.ai/code/session_01AuoNtHJsjqAU1WAu8TGQ5Z) | ? |  |
+| 2026-11-25 | [ההמלצה של אנאבלה עם כתוביות](https://claude.ai/code/session_01AuoNtFtgg3bupZgf268Zux) | ? |  |
+| 2026-11-25 | [מייל: מה לומר לנועם - לפי צחי (19.11)](https://claude.ai/code/session_01AuoNtFpqkLcLqVx3xypRim) | ? |  |
+| 2026-11-25 | [משאבי מחשב לעבודה](https://claude.ai/code/session_01AuoNtG2NH1YfTkXFCaT3Ki) | ? |  |
+| 2026-11-25 | [קמפיין פייסבוק וזוהר דולב](https://claude.ai/code/session_01AuoNtJcbdYXsvMuFHt8v4x) | ? |  |
+| 2026-11-25 | [מיילי אישור חשבון מ-Instagram ו-Meta](https://claude.ai/code/session_01AuoNtJuqxjzGT7LRNu3zb1) | ? |  |
+| 2026-11-25 | [קישור לסיאראם שלי במייל](https://claude.ai/code/session_01AuoNtEQGbsT7mnWB6Zdiib) | ? |  |
+| 2026-11-25 | [מייל: מפת שיחה: ערן רחמני (16.11 11:00)](https://claude.ai/code/session_01AuoNtJc7MvcUn5zB8Vs4tb) | ? |  |
+| 2026-11-25 | [נתוני העסק של ארי לחשבונית](https://claude.ai/code/session_01AuoNtFP5Cdpzrf5KznF7Ef) | ? |  |
+| 2026-11-25 | [מצגת ומסמך לשיחה עם אסדו](https://claude.ai/code/session_01AuoNtJ7TvMx4oWLu9FJiud) | ? |  |
+| 2026-11-25 | [תקלה בגישה למייל](https://claude.ai/code/session_01AuoNtEsAMpqPwcZqbEcHtC) | ? |  |
+| 2026-11-24 | [סמל Bitdefender במגש המערכת](https://claude.ai/code/session_01AuoNtHt52NEgTKm8qbHoCh) | ? |  |
+| 2026-11-24 | [משימות להשלים עם דורון](https://claude.ai/code/session_01AuoNtEeDVxZAtbitMmG61d) | ? |  |
+| 2026-11-23 | [גרפים של כל המניות ב-IBKR](https://claude.ai/code/session_01AuoNtFsRkwV6GroCp2Qi37) | ? |  |
+| 2026-11-23 | [כלל גיבוי לתזכורות פגישות](https://claude.ai/code/session_01AuoNtFrwz9HX3uWe9AKn5d) | ? |  |
+| 2026-11-23 | [גליון תזכורות והתראות](https://claude.ai/code/session_01AuoNtFcGwJLqmwpLHzdgbt) | ? |  |
+| 2026-11-23 | [אימות חשבון אינסטגרם](https://claude.ai/code/session_01AuoNtJoiMZa4ahkKkcCTrL) | ? |  |
+| 2026-11-23 | [Speechly לשליטה קולית](https://claude.ai/code/session_01AuoNtJn8raur7MALhZkZyp) | ? |  |
+| 2026-11-23 | [תעודת עוסק מורשה באיטלקית](https://claude.ai/code/session_01AuoNtFCkqEdPpcq6nc1D79) | ? |  |
+| 2026-11-23 | [פתיחת תיקיות באותו חלון](https://claude.ai/code/session_01AuoNtJipBhn26MvthSzg3w) | ? |  |
+| 2026-11-23 | [שיחה עם נועם שואר](https://claude.ai/code/session_01AuoNtEJnx5DzAozxkdfSeZ) | ? |  |
+| 2026-11-23 | [מחיר לילה בפרזידנט הוטל](https://claude.ai/code/session_01AuoNtEnHvDuTMzzpSjwdQ9) | ? |  |
+| 2026-11-23 | [נסיעות · רכבת מילאנו ← לוונו מומבלו](https://claude.ai/code/session_01AuoNtFPPJe9HoVqum9mUZm) | ? |  |
+| 2026-11-23 | [כלים · משימות מתוזמנות בענן במקום במחשב](https://claude.ai/code/session_01AuoNtGf9MnUp6V77EvnEMV) | ? |  |
+| 2026-11-23 | [לוח התראות לשיחת התאמה](https://claude.ai/code/session_01AuoNtJJGJWbwU1ewWRHxhb) | ? |  |
+| 2026-11-21 | [הסתרת המסך](https://claude.ai/code/session_01AuoNtELpyUc7oVuoJtTExx) | ? |  |
+| 2026-11-21 | [הקלטות מדיטציית האני החומל](https://claude.ai/code/session_01AuoNtHDSKap8Ji2BxahUt3) | ? |  |
+| 2026-11-20 | [טלפון · ניקוי ג'ימייל מזבל](https://claude.ai/code/session_01AuoNtEui9wX3Az8mbHYymn) | ? |  |
+| 2026-11-20 | [נוכחות בפגישות ביום שישי](https://claude.ai/code/session_01AuoNtG2qobMjjPbCppjRS4) | ? |  |
+| 2026-11-20 | [איטליה · רכבת לגנאנו-מילאנו ושביתה 20.11](https://claude.ai/code/session_01AuoNtHbNg4EfBeDcuDdraA) | ? |  |
+| 2026-11-20 | [גונג בהקלטות האני החומל](https://claude.ai/code/session_01AuoNtFocKkEEBvauBp3WSJ) | ? |  |
+| 2026-11-20 | [טבלת התגמול של נועם שואר](https://claude.ai/code/session_01AuoNtGMKYsayWh6fhinGRr) | ? |  |
+| 2026-11-19 | [מצב אינסטגרם](https://claude.ai/code/session_01AuoNtGFnvQQBd3CBLFB1op) | ? |  |
+| 2026-11-19 | [נועם שואר בתיקיית לקוחות בג'ימייל1](https://claude.ai/code/session_01AuoNtFjjR4H8YYSkEtQSjY) | ? |  |
+| 2026-11-19 | [סקיל לכתיבה שיווקית1](https://claude.ai/code/session_01AuoNtK2Gf3SHxBfQVZJURz) | ? |  |
+| 2026-11-19 | [ישעיהו בסרטון של ניצן](https://claude.ai/code/session_01AuoNtFtARLrbZjyk6DJzKC) | ? |  |
+| 2026-11-19 | [סקיל לכתיבה שיווקית](https://claude.ai/code/session_01AuoNtFVqFSoqURFuLGJhSg) | ? |  |
+| 2026-11-19 | [חלון לא רצוי בזום](https://claude.ai/code/session_01AuoNtEbMMWcWbZgpVhKkDL) | ? |  |
+| 2026-11-19 | [פגישה עד 12 ללא עומס במחשב](https://claude.ai/code/session_01AuoNtEf7KvQuTNNTYVXife) | ? |  |
+| 2026-11-19 | [תדריך שיחה במייל](https://claude.ai/code/session_01AuoNtHkkV6poNhRw1rwjL5) | ? |  |
+| 2026-11-19 | [תיקיית תולעי המשי](https://claude.ai/code/session_01AuoNtFekmsw3w4bSovTfqE) | ? |  |
+| 2026-11-19 | [אייקונים בצבע](https://claude.ai/code/session_01AuoNtGRKQXKuF5MgrwBzBJ) | ? |  |
+| 2026-11-19 | [שיפור ביצועי המחשב ללא עלות](https://claude.ai/code/session_01AuoNtJW5xhPLLcwGcgPJ9u) | ? |  |
+| 2026-11-19 | [נועם שואר בתיקיית לקוחות בג'ימייל](https://claude.ai/code/session_01AuoNtFSjU97aCYQh5e69Dh) | ? |  |
+| 2026-11-19 | [גליון הוצאות קבועות עד 2027](https://claude.ai/code/session_01AuoNtF5L6mnJL7bGdkXWhP) | ? |  |
+| 2026-11-19 | [גיליון תזרים Google Sheets](https://claude.ai/code/session_01AuoNtHX4DRWhFFsVareKc1) | ? |  |
+| 2026-11-19 | [נקודות לשיחה עם נועם מצחי1](https://claude.ai/code/session_01AuoNtHNby9GsQu9Rvj3Z1V) | ? |  |
+| 2026-11-19 | [נקודות לשיחה עם נועם מצחי](https://claude.ai/code/session_01AuoNtHLWxpWa9yeQyaHZb7) | ? |  |
+| 2026-11-19 | [מייל: [גיבוי בקשה] שיחה עם צחי + טבלת התגמול של נועם שואר - 17.11.27](https://claude.ai/code/session_01AuoNtJJVhjLvuc7a7BWKH9) | ? |  |
+| 2026-11-19 | [פגישות אחרונות עם דורון](https://claude.ai/code/session_01AuoNtJUJJT8KGuLaBmm8gE) | ? |  |
+| 2026-11-19 | [סיכום שיחה עם נועם שואר1](https://claude.ai/code/session_01AuoNtHuBErs7PPjfYVFvro) | ? |  |
+| 2026-11-19 | [חיבור אינסטגרם yeshayahu_reeb ו-vidIQ](https://claude.ai/code/session_01AuoNtEWPhrQaAueFSaLYuz) | ? |  |
+| 2026-11-19 | [הודעות לידים בשתי גרסאות](https://claude.ai/code/session_01AuoNtJKzyt98SgVgJYPe9H) | ? |  |
+| 2026-11-18 | [הזמנת עבודה לרונית](https://claude.ai/code/session_01AuoNtFf2PYBJEQDqV26EzP) | ? |  |
+| 2026-11-18 | [מייל: [גיבוי בקשה] שיחה עם צחי + טבלת התגמול של נועם שואר - 17.11.28](https://claude.ai/code/session_01AuoNtJ3DwFqC4HGwsF8VAX) | ? |  |
+| 2026-11-18 | [לשוניות בדיקת סוכר Accu-Chek](https://claude.ai/code/session_01AuoNtF3hNyf5y7yv1J51yT) | ? |  |
+| 2026-11-18 | [השאלה האחרונה משארי](https://claude.ai/code/session_01AuoNtGQQbPLeQUdm4RzhbL) | ? |  |
+| 2026-11-18 | [גודל תיקיות ליד תאריך שינוי](https://claude.ai/code/session_01AuoNtEvy4dTzFd35U2yvMq) | ? |  |
+| 2026-11-18 | [מספר תשלומים ללקוחה פוטנציאלית](https://claude.ai/code/session_01AuoNtFQku8MRvJSu2wDe6v) | ? |  |
+| 2026-11-18 | [תיקיית מועמדים ללקוחות בג'ימייל](https://claude.ai/code/session_01AuoNtGnUPaLk5yuS4o7FqY) | ? |  |
+| 2026-11-18 | [העברת הקלטות זום ללקוחות](https://claude.ai/code/session_01AuoNtFdjkGi9XdXdHGSeNQ) | ? |  |
+| 2026-11-17 | [חשבוניות ותשלומים לרוני](https://claude.ai/code/session_01AuoNtF3Dc6v2gKjrSV9uDb) | ? |  |
+| 2026-11-17 | [מענה לניר שלא רוכש](https://claude.ai/code/session_01AuoNtGyo2KvUoUxqwbRaP2) | ? |  |
+| 2026-11-17 | [פגישות אחרונות עם דורון1](https://claude.ai/code/session_01AuoNtFWKGbVFY6f9Kohzua) | ? |  |
+| 2026-11-17 | [מפת שיחה לענבל נאור](https://claude.ai/code/session_01AuoNtHugVjyvpreCxB5eVK) | ? |  |
+| 2026-11-17 | [התחברות לזום דרך הדפדפן](https://claude.ai/code/session_01AuoNtJYJudNcCQuHcNAFEv) | ? |  |
+| 2026-11-17 | [אבן דרך בתהליך הפולואפ1](https://claude.ai/code/session_01AuoNtGK3PTiKoDVgmN1i8e) | ? |  |
+| 2026-11-17 | [מודל חלוקת הכנסות עם נועם](https://claude.ai/code/session_01AuoNtHjsPnoUgMYjZST1M1) | ? |  |
+| 2026-11-17 | [מקצועיות מול נחמדות במכירה](https://claude.ai/code/session_01AuoNtFuWmrvSADaiJentmU) | ? |  |
+| 2026-11-17 | [Fattura 21/2025 Marika Cazzoni](https://claude.ai/code/session_01AuoNtH5dWtQxbegJTBHj2D) | ? |  |
+| 2026-11-16 | [מערכת הדיוור של ארז בן שוהם](https://claude.ai/code/session_01AuoNtGTAXcB5atisUNTLWN) | ? |  |
+| 2026-11-15 | [הוראות אוטומציה לדפדפן Chrome](https://claude.ai/code/session_01AuoNtHMVFfAGorvfgJus3U) | ? |  |
+| 2026-11-15 | [טלפון Pixel לאחסון ללא הגבלה](https://claude.ai/code/session_01AuoNtHX1z71AZQVoMXcWP3) | ? |  |
+| 2026-11-15 | [מייל: קביעת פגישות התאמה: נמצאה הסיבה + נוהל שימנע את זה1](https://claude.ai/code/session_01AuoNtK43pdKKWn7EJcHyyW) | ? |  |
+| 2026-11-15 | [מייל בסגנון הכתיבה שלי2](https://claude.ai/code/session_01AuoNtGUCHmTncVskk6Q2HA) | ? |  |
+| 2026-11-15 | [ניקוי מיילי ליד בדיקה שלך](https://claude.ai/code/session_01AuoNtEV7oXgEXoshZCsdQ3) | ? |  |
+| 2026-11-15 | [מייל: למידה בעפ של מדיטציות1](https://claude.ai/code/session_01AuoNtJi152xnrko4EAEM8d) | ? |  |
+| 2026-11-14 | [yeshayahu-quiet-clover](https://claude.ai/code/session_01AuoNtFNXhvRBvSeknWGZaL) | ? |  |
 | 2026-11-12 | [יתרות גמל והשתלמות](https://claude.ai/code/session_01AuoNtERxnzvFhqzt5qcX4w) | ? |  |
 | 2026-11-12 | [העברת כספים מפועלים ל-IBKR](https://claude.ai/code/session_01AuoNtG2e9Y3d24N7ib2C4b) | ? |  |
 | 2026-11-12 | [מפת שיחה שירן שליו2](https://claude.ai/code/session_01AuoNtJHGXDqiW3kucLcaUW) | ? |  |
@@ -506,6 +1042,43 @@
 
 | עודכן | שיחה | מלאה | מצב אחרון |
 |---|---|---|---|
+| 2026-12-17 | [yesh-pc-inherited-stallman](https://claude.ai/code/session_01AuoNtJGfZwfSM5MRFJnBg2) | ? |  |
+| 2026-12-17 | [yesh-pc-deep-stonebraker](https://claude.ai/code/session_01AuoNtK1qMowe7sTSLBEABp) | ? |  |
+| 2026-12-16 | [yesh-pc-imperative-simon](https://claude.ai/code/session_01AuoNtGQRb8wjFjCx8tJMFu) | ? |  |
+| 2026-12-16 | [yesh-pc-hazy-curry](https://claude.ai/code/session_01AuoNtG18d1Vfd1Yf3GCKNM) | ? |  |
+| 2026-12-16 | [yesh-pc-snug-mist](https://claude.ai/code/session_01AuoNtHLMo2bX1XLnRG636X) | ? |  |
+| 2026-12-16 | [yesh-pc-velvety-naur](https://claude.ai/code/session_01AuoNtGKQhp5KTTUY42a81L) | ? |  |
+| 2026-12-15 | [yesh-pc-splendid-mountain](https://claude.ai/code/session_01AuoNtJEc3Us3hTGkovHk2S) | ? |  |
+| 2026-12-15 | [yesh-pc-swift-canyon](https://claude.ai/code/session_01AuoNtFxV84fPfQd5k7czDA) | ? |  |
+| 2026-12-15 | [yesh-pc-joyful-balloon](https://claude.ai/code/session_01AuoNtHqahMeHe19q7QWrap) | ? |  |
+| 2026-12-14 | [yesh-pc-jaunty-tiger](https://claude.ai/code/session_01AuoNtJKF6VxzwVft7rMARA) | ? |  |
+| 2026-12-14 | [yesh-pc-crystalline-crown](https://claude.ai/code/session_01AuoNtHnmnHmNr1ge6m9UcF) | ? |  |
+| 2026-12-14 | [yesh-pc-happy-snowglobe](https://claude.ai/code/session_01AuoNtH4dUtA3zbZypFHsnN) | ? |  |
+| 2026-12-14 | [yesh-pc-compressed-sunbeam](https://claude.ai/code/session_01AuoNtJnxikgRWBAKAgPkG7) | ? |  |
+| 2026-12-13 | [yesh-pc-moonlit-book](https://claude.ai/code/session_01AuoNtFzLzV6frHYJSzDvvu) | ? |  |
+| 2026-12-13 | [yesh-pc-flickering-puppy](https://claude.ai/code/session_01AuoNtHLuXME6PxPWT3f8p8) | ? |  |
+| 2026-12-13 | [yesh-pc-fluttering-tarjan](https://claude.ai/code/session_01AuoNtFf76YMXzniSer2Fd4) | ? |  |
+| 2026-12-13 | [yesh-pc-jiggly-babbage](https://claude.ai/code/session_01AuoNtHgcCDUBchuWVmAvEy) | ? |  |
+| 2026-12-13 | [yesh-pc-mellow-metcalfe](https://claude.ai/code/session_01AuoNtFgGobZvucPZhSrcMb) | ? |  |
+| 2026-12-07 | [yesh-pc-stateful-journal](https://claude.ai/code/session_01AuoNtJCeU9bUucUucoYvLD) | ? |  |
+| 2026-12-06 | [yesh-pc-optimized-gem](https://claude.ai/code/session_01AuoNtEYcuKaa4ZrxWJ5tVY) | ? |  |
+| 2026-12-06 | [yesh-pc-zesty-island](https://claude.ai/code/session_01AuoNtEVc5fVqSsZjSYJM7V) | ? |  |
+| 2026-12-06 | [yesh-pc-temporal-breeze](https://claude.ai/code/session_01AuoNtFagwprxfSQ75asBce) | ? |  |
+| 2026-12-03 | [yesh-pc-zazzy-torvalds](https://claude.ai/code/session_01AuoNtF3yFPw6U4hdB43Gqg) | ? |  |
+| 2026-12-02 | [yesh-pc-ethereal-swing](https://claude.ai/code/session_01AuoNtER5DqiAzrbWPE67bF) | ? |  |
+| 2026-12-02 | [yesh-pc-playful-wigderson](https://claude.ai/code/session_01AuoNtGx47Fk8qgi8z6VBoN) | ? |  |
+| 2026-12-01 | [yesh-pc-compressed-papert](https://claude.ai/code/session_01AuoNtGpUCRd9p5KgCBcedz) | ? |  |
+| 2026-11-25 | [yesh-pc-expressive-hennessy](https://claude.ai/code/session_01AuoNtFi2iCg2k54UnDVvjB) | ? |  |
+| 2026-11-25 | [yesh-pc-misty-kite](https://claude.ai/code/session_01AuoNtJbWt2FSihPn5RDE7E) | ? |  |
+| 2026-11-19 | [yesh-pc-proud-forest](https://claude.ai/code/session_01AuoNtFDRGRx7YbBd8woa4g) | ? |  |
+| 2026-11-19 | [yesh-pc-tender-llama](https://claude.ai/code/session_01AuoNtEeC1KkRxjxLfywArL) | ? |  |
+| 2026-11-19 | [yesh-pc-wild-panda](https://claude.ai/code/session_01AuoNtHYPar3z82EFV2GcZZ) | ? |  |
+| 2026-11-19 | [yesh-pc-velvety-quasar](https://claude.ai/code/session_01AuoNtEtgPSMCmfHwF1m4Wg) | ? |  |
+| 2026-11-19 | [yesh-pc-parallel-truffle](https://claude.ai/code/session_01AuoNtFsHb5pUGnKU8yQKoZ) | ? |  |
+| 2026-11-19 | [yesh-pc-flickering-pretzel](https://claude.ai/code/session_01AuoNtFXbAFcRhUJAyfx3B7) | ? |  |
+| 2026-11-17 | [yesh-pc-giggly-galaxy](https://claude.ai/code/session_01AuoNtFbxqY7kFn36KeR6m6) | ? |  |
+| 2026-11-16 | [yesh-pc-sorted-clover](https://claude.ai/code/session_01AuoNtFThFqP3G74fQCHoSE) | ? |  |
+| 2026-11-15 | [yesh-pc-cryptic-teacup](https://claude.ai/code/session_01AuoNtF7bH1mVXWhLyPzHeq) | ? |  |
 | 2026-11-11 | [yesh-pc-lovely-lollipop](https://claude.ai/code/session_01AuoNtHZtPLXXpUqsDLck9j) | ? |  |
 | 2026-11-10 | [yesh-pc-validated-wombat](https://claude.ai/code/session_01AuoNtGjnAiae7HXU9f3R7T) | ? |  |
 | 2026-11-10 | [yesh-pc-compiled-oasis](https://claude.ai/code/session_01AuoNtF6TZR22BJoDTfQCsy) | ? |  |
